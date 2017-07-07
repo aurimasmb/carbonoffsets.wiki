@@ -2,10 +2,7 @@ Welcome to the carbonoffsets wiki!
 
 This is a guide for those interested in offsetting their personal carbon emissions from flying.
 
-## Calculating 
-
-Your Contribution to Climate Change
-
-## Offsetting
+1. [Calculate](./calculate.md) your impact.
+2. [Offset](./offset.md) your impact.
 
 
