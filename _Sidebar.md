@@ -1,3 +1,4 @@
-asdfasdf
+# Custom Sidebar
 
-asdfasdf
+Sidebar Content 1  
+Sidebar Content 2  
