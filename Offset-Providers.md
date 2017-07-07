@@ -1,1 +1,0 @@
-a list of offset providers
