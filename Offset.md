@@ -38,4 +38,4 @@ Still waiting to hear back from them on their high price and question of units b
 
 ### Climate Care 
 
-expensive units...
+expensive units and some other concerns right?
