@@ -13,6 +13,10 @@ http://www.v-c-s.org/
 
 http://www.v-c-s.org/vcs-quality-assurance-principles/
 
+
+
+
+
 ## Gold Standard
 
 https://www.goldstandard.org/
@@ -24,7 +28,9 @@ https://cdm.unfccc.int/
 
 The CDM has been criticised for "weak environmental integrity, high transaction costs and complex governance." by [Michaelowa 2012](http://cdmpolicydialogue.org/research/1030_strengths.pdf) 
 
+https://www.c2es.org/docUploads/clean-development-mechanism-review-of-first-international-offset-program.pdf
 
+http://www.cdcclimat.com/IMG/pdf/12-10-05_climate_report_37_-_10_lessons_from_10_years_of_cdm.pdf
 
 Units are called Certified Emissions Reduction (CER) credits.
 
