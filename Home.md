@@ -28,3 +28,7 @@ Carbon offset projects either decrease future emissions or sequester existing on
 **5. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
 
 [NASA](https://climate.nasa.gov/evidence/) does a pretty good job of explaining anthropogenic climate change and the role of carbon emissions in causing it.
+
+**6. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
+
+dunno .lol
