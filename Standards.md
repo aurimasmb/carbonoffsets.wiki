@@ -32,3 +32,12 @@ has some concerns with additionality - https://environment.yale.edu/blog/2007/12
 here is the CDM tool for additionality: http://cdm.unfccc.int/methodologies/PAmethodologies/tools/am-tool-01-v7.0.0.pdf
 
 http://cdm.unfccc.int/Reference/tools/index.html
+
+The CDM verifies additionality by:
+1. Establishing a **baseline** of what emissions would be if the project were not to take place.
+2. Computing what the emissions would be if the project does take place.
+
+The emissions reductions are the difference of these two.
+
+
+
