@@ -44,4 +44,7 @@ Other criticisms of the CDM:
 http://www.triplepundit.com/2010/10/cdm-criticism-surges-success-china/
 
 
+http://cdmpolicydialogue.org/research/1030_strengths.pdf
+
+
 
