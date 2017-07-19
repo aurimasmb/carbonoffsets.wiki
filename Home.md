@@ -9,7 +9,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 
 **1. Are carbon offsets a scam?**
 
-Mention the VCS , gold standard, explain the voluntary carbon offsets market.
+Mention the VCS , gold standard, explain the voluntary carbon offsets market. Mention concerns about united?
 
 **2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
 
