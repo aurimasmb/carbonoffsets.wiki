@@ -27,3 +27,8 @@ Units are called Certified Emissions Reduction (CER) credits.
 CDM also 
 
 started with the Kyoto protocol
+
+has some concerns with additionality - https://environment.yale.edu/blog/2007/12/additionality-and-the-cdm/
+here is the CDM tool for additionality: http://cdm.unfccc.int/methodologies/PAmethodologies/tools/am-tool-01-v7.0.0.pdf
+
+http://cdm.unfccc.int/Reference/tools/index.html
