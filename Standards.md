@@ -39,5 +39,9 @@ The CDM verifies additionality by:
 
 The emissions reductions are the difference of these two.
 
+Other criticisms of the CDM:
+
+http://www.triplepundit.com/2010/10/cdm-criticism-surges-success-china/
+
 
 
