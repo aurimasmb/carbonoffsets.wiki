@@ -24,6 +24,9 @@ _Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spre
 
 _Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_ - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10).
 
+
+Also add the CDM purchasing thing: https://offset.climateneutralnow.org/
+
 ### BP Target Neutral
 
 Every project which BP Target Neutral purchases offsets from comply with either the Verified Carbon Standard (VCS), Gold Standard, or the Clean Development Mechanism (CDM).
