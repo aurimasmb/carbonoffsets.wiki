@@ -6,7 +6,7 @@ Accurately calculating the carbon footprint you wish to offset is vital and chal
 
 ## Online Calculators
 
-Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset. Most of our recommended [providers](wiki/Offset) also have calculators built in.
+Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset. Most of our recommended [providers](Offset) also have calculators built in.
 
 [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)
 
