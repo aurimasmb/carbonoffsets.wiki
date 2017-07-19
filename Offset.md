@@ -15,16 +15,16 @@ Here is a list of Carbon Offset Retailers which we have compiled.
 | United Airlines  | $10.00 or £7.80 | $1.50 or £1.16 |   |   |   |
 | Climate Care  |  £7.42 |  |  |   |   |
 
-_Calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
+_Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
 _Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_
 
-## BP Target Neutral
+### BP Target Neutral
 
 notes
 
-## United Airlines 
+### United Airlines 
 
-## Climate Care 
+### Climate Care 
 
 
