@@ -31,7 +31,7 @@ dunno .lol
 
 **6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
 
-[CORSIA](https://www.icao.int/environmental-protection/Pages/market-based-measures.aspx)
+add some discussion of [CORSIA](https://www.icao.int/environmental-protection/Pages/market-based-measures.aspx). send to policy page for more detail.
 
 **7. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
 
