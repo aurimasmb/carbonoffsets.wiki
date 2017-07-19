@@ -13,6 +13,8 @@ Mention the VCS , gold standard, explain the voluntary carbon offsets market.
 
 **2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
 
+Yes. There are some emissions which are clearly harder to avoid than others, like flying. Especially if you live far away from family friends. ...
+
 **3. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
 
 some offset projects are reduction of emissions. some are sequestration.
