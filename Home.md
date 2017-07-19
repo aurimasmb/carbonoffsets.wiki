@@ -5,4 +5,20 @@ This is a guide for those interested in offsetting their personal carbon emissio
 1. [Calculate](wiki/Calculate) your impact.
 2. [Offset](wiki/Offset) your impact.
 
+## FAQ:
+
+**1. Are carbon offsets a scam?**
+
+Mention the VCS , gold standard, explain the voluntary carbon offsets market.
+
+**2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
+
+**3. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
+
+some offset projects are reduction of emissions. some are sequestration.
+
+_We should check if BP is selling units which have definitely already been offset?_
+
+**4. **
+
 
