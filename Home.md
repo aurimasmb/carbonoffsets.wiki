@@ -20,7 +20,7 @@ Yes. There are some emissions which are clearly harder to avoid than others, lik
 
 some offset projects are reduction of emissions. some are sequestration.
 
-_We should check if BP is selling units which have definitely already been offset?_
+_We should check if BP is selling units which have definitely already been offset? Or will be offset in future...?_
 
 **4. **
 
