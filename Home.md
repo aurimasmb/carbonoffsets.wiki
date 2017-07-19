@@ -25,10 +25,14 @@ Legitimate providers will only put money into projects that meet some third-part
 
 Carbon offset projects either decrease future emissions or sequester existing ones. Based on an assessment of how much carbon a project will offset, it is assigned a certain number of Verified Carbon Units (VCUs), equivalent to one tonne of CO2-equivalent. When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are double-counted. Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
 
-**5. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
-
-[NASA](https://climate.nasa.gov/evidence/) does a pretty good job of explaining anthropogenic climate change and the role of carbon emissions in causing it.
-
-**6. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
+**5. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
 
 dunno .lol
+
+**6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
+
+[CORSIA](https://www.icao.int/environmental-protection/Pages/market-based-measures.aspx)
+
+**7. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
+
+[NASA](https://climate.nasa.gov/evidence/) does a pretty good job of explaining anthropogenic climate change and the role of carbon emissions in causing it.
