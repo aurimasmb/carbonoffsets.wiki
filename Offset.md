@@ -24,6 +24,8 @@ _Reference prices are taken from [State of the Voluntary Carbon Markets Report 2
 
 notes
 
+[List of BP Target Neutral Carbon Offsetting Projects](https://www.bptargetneutral.com/uk/how-we-work/our-projects/)
+
 ### United Airlines 
 
 Still waiting to hear back from them on their high price and question of units being associated with project or not yet purchased???
