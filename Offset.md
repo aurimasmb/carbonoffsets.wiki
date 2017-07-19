@@ -6,6 +6,8 @@ Carbon offsets are sold by carbon offsetting projects which are monitored by one
 
 You can see the registry of carbon units  -- VCS here... 
 
+**question: are the units that are sold ones which have already been definitely physically avoided / sequestered, or are some of them the promise to do so?**
+
 Here is a list of Carbon Offset Retailers which we have compiled.
 
 ## Carbon Retailers
