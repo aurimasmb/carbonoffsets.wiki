@@ -23,7 +23,7 @@ Legitimate providers will only put money into projects that meet some third-part
 
 **4. What does "retiring" / "cancelling" a carbon offset unit mean?**
 
-Carbon offset projects either decrease future emissions or sequester existing ones. Based on an assessment of how much carbon a project will offset, it is assigned a certain number of Verified Carbon Units (VCUs), equivalent to one tonne of CO2-equivalent. When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are double-counted. Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
+Carbon offset projects either decrease future emissions or sequester existing ones. Based on an assessment of how much carbon a project will offset, it is assigned a certain number of Verified Carbon Units (VCUs), equivalent to one tonne of CO2-equivalent. When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are ["double-counted"](http://database.v-c-s.org/sites/v-c-s.org/files/VCS%20Policy%20Brief,%20Double%20Counting.pdf). Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
 
 **5. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
 
