@@ -22,6 +22,10 @@ https://www.goldstandard.org/
 
 https://cdm.unfccc.int/
 
+The CDM has been criticised for "weak environmental integrity, high transaction costs and complex governance." by [Michaelowa 2012](http://cdmpolicydialogue.org/research/1030_strengths.pdf) 
+
+
+
 Units are called Certified Emissions Reduction (CER) credits.
 
 CDM also 
