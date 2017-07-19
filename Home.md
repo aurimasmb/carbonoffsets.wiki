@@ -22,6 +22,7 @@ some offset projects are reduction of emissions. some are sequestration.
 
 _We should check if BP is selling units which have definitely already been offset? Or will be offset in future...?_
 
-**4. **
+**4. What does "retiring" a carbon offset unit mean?**
 
+Once a carbon unit has been retired it cannot be resold to anyone else. This means effectively that the entity that retired can claim that it and it alone has offset that amount of emissions. This is why a central registry of carbon units is needed. The registry provides a way to make sure that carbon units cannot be "double-counted". If an individual, business, or government wants to be able to claim that it has to offset a certain amount of carbon emissions, they must produce evidence that they have retired those offsets. This is why it is important as an individual to demand this evidence from your carbon offset retailer, so that you can be certain that the retailer you purchase from is not selling the same carbon units more than once.
 
