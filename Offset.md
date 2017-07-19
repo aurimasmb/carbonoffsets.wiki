@@ -4,7 +4,7 @@ Once you know your impact, here's how you can offset it.
 
 Carbon offsets are sold by carbon offsetting projects which are monitored by [independent 3rd-party auditors](http://database.v-c-s.org/verification-validation/what-vvb) accredited by one of the carbon offsets standards organisations (VCS, ___, ____). Carbon offset projects register carbon units (usually 1 ton of CO2 offset each) with these standards bodies, which verify that the units meet all standards requirements for quality and .... . Once registered these units are then bought by businesses or entities who would like to offset their emissions. [Individuals are not allowed to buy units directly from offsetting projects or hold units](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so usually units are sold by Carbon Offset Retailers who buy units in bulk and sell these to individuals seeking to offset their carbon.
 
-You can see the registry of carbon units  -- VCS here... 
+You can see the [registry of carbon units  -- VCS here...](http://www.vcsprojectdatabase.org/#/vcus)
 
 **Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
 
