@@ -26,6 +26,8 @@ notes
 
 ### United Airlines 
 
+Still waiting to hear back from them on their high price and question of units being associated with project or not yet purchased???
+
 ### Climate Care 
 
-
+expensive units...
