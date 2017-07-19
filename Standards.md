@@ -4,6 +4,8 @@ A quick overview of the standards organisation which provide accreditation for t
 
 http://www.v-c-s.org/
 
+http://www.v-c-s.org/vcs-quality-assurance-principles/
+
 ## Gold Standard
 
 
