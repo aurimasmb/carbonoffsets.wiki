@@ -1,6 +1,8 @@
-This page explains how to calculate your impact on climate change from flying.
+**How carbon footprint calculators work**
 
-_Let's put some academic literature here on exactly how to quantify your GHG impact from flying._
+Accurately calculating the carbon footprint you wish to offset is vital and challenging. For the most part, you can trust the calculators built into the [providers](wiki/Offset). This page is for those interested in learning more about how carbon footprints are calculated, especially for flights.
+
+[Carbonfootprint.com](http://www.carbonfootprint.com/calculatorfaqs.html) has a decent explanation. The baseline emissions for a flight are calculated based on the type of flight/plane and the distance traveled. An 8% bump is added to account for planes not often taking the most direct route (avoiding international airspace, etc.). The calculation for your personal share of that flight is based on the seat you have (First or Economy) and average plane occupancy numbers. Sometimes, a factor of 1.9 is used to account for Radiative Forcing (basically, high altitude emissions are more powerful than low-altitude ones). This factor comes from Defra.
 
 **Radiative forcing**
 
@@ -9,11 +11,10 @@ plane, economy class..
 
 ## Online Calculators
 
-
-Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset.
+Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset. Most of our recommended [providers](wiki/Offset) also have calculators built in.
 
 [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)
 
-[climatecare.org](http://www.http://climatecare.org/calculator/)
+[climatecare.org](www.http://climatecare.org/calculator/)
 
 [myclimate](http://www.http://co2.myclimate.org/en/flight_calculators/new), which calculates emissions from a given flight trajectory.
