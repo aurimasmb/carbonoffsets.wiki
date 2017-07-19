@@ -12,7 +12,7 @@ Here is a list of Carbon Offset Retailers which we have compiled.
 
 | Retailer | Price / Tonne | Reference Price | Standards  | Emissions Calculation Methodology  |
 |---|---|---|---|---|
-| BP Target Neutral | £2.83  | | VCS / Gold / CAR?  | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
+| BP Target Neutral | £2.83  | | VCS / CDM / Gold Standard | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | United Airlines  | $10.00 or £7.80 | $1.50 or £1.16 |   |   |
 | Climate Care  |  £7.42 |  |  |   |
 
@@ -22,7 +22,13 @@ _Reference prices are taken from [State of the Voluntary Carbon Markets Report 2
 
 ### BP Target Neutral
 
-notes
+Every project which BP Target Neutral purchases offsets from comply with either the Verified Carbon Standard (VCS), Gold Standard, or the Clean Development Mechanism (CDM).
+
+BP retires its carbon offsets in bulk. 
+
+BP on providing an audit trail:
+
+>Hi, we’ve spoken to the retirement team and this is something we would struggle to provide in terms of an audit trail. All offsets going through our online carbon calculator are grouped together and retired in bulk which means we wouldn’t be able to separate your flights in the registry and make a connection with a specific offset project. We do provide a full audit service for large volumes based on an invoice transaction ie. not via the online credit card calculator but this is usually for offset programmes around 4000+ tCO2e per year. If you are in that volume area then let us know.
 
 [List of BP Target Neutral Carbon Offsetting Projects](https://www.bptargetneutral.com/uk/how-we-work/our-projects/)
 
