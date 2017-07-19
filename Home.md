@@ -1,9 +1,10 @@
 Welcome to the carbonoffsets wiki!
 
-This is a guide for those interested in offsetting their personal carbon emissions from flying.
+This is a guide for those interested in offsetting their personal carbon emissions from flying (or anything, really).
 
+The basic process is to:
 1. [Calculate](wiki/Calculate) your impact.
-2. [Offset](wiki/Offset) your impact.
+2. [Offset](wiki/Offset) your impact through an offset provider (Note that our suggested providers will calculate your impact).
 
 ## FAQ:
 
@@ -14,15 +15,16 @@ Mention the VCS , gold standard, explain the voluntary carbon offsets market. Me
 
 **2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
 
-Yes. There are some emissions which are clearly harder to avoid than others, like flying. Especially if you live far away from family friends. ...
+Of course! Do all you can. Carbon offsets are for those emissions that are much harder to avoid, like flying (Especially if you live far away from family friends...).
 
 **3. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
 
-some offset projects are reduction of emissions. some are sequestration.
-
-_We should check if BP is selling units which have definitely already been offset? Or will be offset in future...?_
+Legitimate providers will only put money into projects that meet some third-party standard. Some standards are stricter than others, but most are quite strong. Offsets act as a promise of reduced CO2, either by decreasing future emissions (renewable energy projects, for example) or sequestering emissions (forestry/tree planting).
 
 **4. What does "retiring" a carbon offset unit mean?**
 
-Once a carbon unit has been retired it cannot be resold to anyone else. This means effectively that the entity that retired can claim that it and it alone has offset that amount of emissions. This is why a central registry of carbon units is needed. The registry provides a way to make sure that carbon units are not "double-counted". If an individual, business, or government wants to be able to claim that it has to offset a certain amount of carbon emissions, they must produce evidence that they have retired those offsets. This is why it is important as an individual to ask for this evidence from your carbon offset retailer, so that you can be certain that the retailer you purchase from is not selling the same carbon units more than once.
+Carbon offset projects either decrease future emissions or sequester existing ones. Based on an assessment of how much carbon a project will offset, it is assigned a certain number of Verified Carbon Units (VCUs), equivalent to one tonne of CO2-equivalent. When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are double-counted. Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
 
+**5. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
+
+[NASA](https://climate.nasa.gov/evidence/) does a pretty good job of explaining anthropogenic climate change and the role of carbon emissions in causing it.
