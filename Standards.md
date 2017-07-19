@@ -2,7 +2,7 @@ A quick overview of the standards organisation which provide accreditation for t
 
 |                             |   | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
-| Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | Yes. Two independent registry providers: APX, Markit. | Yes, see [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
+| Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | Yes. Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
 | Gold Standard               |   |       |                                                       |   |
 | Clean Development Mechanism |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    |   |
 
