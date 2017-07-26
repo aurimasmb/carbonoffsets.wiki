@@ -25,7 +25,7 @@ Legitimate providers will only put money into projects that meet some third-part
 
 Carbon offset projects either decrease future emissions or sequester existing ones. Based on an assessment of how much carbon a project will offset, it is assigned a certain number of Verified Carbon Units (VCUs), equivalent to one tonne of CO2-equivalent. When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are ["double-counted"](http://database.v-c-s.org/sites/v-c-s.org/files/VCS%20Policy%20Brief,%20Double%20Counting.pdf). Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
 
-**5. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
+**5. When do my carbon offsets actually take effect?**
 
 According to the VCS, carbon offsets are only registered _after_ the avoidance or sequestration of emissions has already taken place. So when you buy a carbon offset which is registered with these standards, you are paying for carbon that has already been either removed from the atmosphere or prevented from entering the atmosphere. Beware of projects outside of the schemes which sell offsets which have not yet occurred (for example: Kolvidur)!
 
