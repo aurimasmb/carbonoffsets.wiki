@@ -3,9 +3,7 @@ A quick overview of the standards organisation which provide accreditation for t
 some good notes: http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
 
 
-**Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
-
-**Question: Do Gold Standard and CDM have a crediting period style carbon offsets system?**
+# Carbon Offset Standards
 
 
 |                             |   | Units | Registry                                              | Independent Auditors  |
@@ -14,8 +12,9 @@ some good notes: http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
 | **Gold Standard**               |   |       |                                                       |   |
 | **Clean Development Mechanism** |   | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
 
+**Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
 
-# Carbon Offset Standards
+**Question: Do Gold Standard and CDM have a crediting period style carbon offsets system?**
 
 ## Verified Carbon Standard (VCS)
 
