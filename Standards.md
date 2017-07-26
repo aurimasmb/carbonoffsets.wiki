@@ -3,12 +3,12 @@ A quick overview of the standards organisation which provide accreditation for t
 
 **Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
 
-You can see the [registry of carbon units  -- VCS here...](http://www.vcsprojectdatabase.org/#/vcus)
+You can see the [registry of carbon units  -- VCS here...]()
 
 
 |                             |   | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
-| Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | Yes. Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
+| Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
 | Gold Standard               |   |       |                                                       |   |
 | Clean Development Mechanism |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    |   |
 
