@@ -4,8 +4,6 @@ Once you know your impact, here's how you can offset it.
 
 Carbon offsets are sold by carbon offsetting projects which are monitored by [independent 3rd-party auditors](http://database.v-c-s.org/verification-validation/what-vvb) accredited by one of the carbon offsets standards organisations (VCS, ___, ____). Carbon offset projects register carbon units (usually 1 ton of CO2 offset each) with these standards bodies, which verify that the projects meet all standards requirements for quality and are calculating their carbon offsets accurately. Once registered these units are then bought by businesses or entities who would like to offset their emissions. [Individuals are not allowed to buy units directly from offsetting projects or hold units](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so usually units are sold by Carbon Offset Retailers who buy units in bulk and sell these to individuals seeking to offset their carbon.
 
-You can see the [registry of carbon units  -- VCS here...](http://www.vcsprojectdatabase.org/#/vcus)
-
 **Question: are the units that are sold ones which have already been definitely physically avoided / sequestered, or are some of them the promise to do so?**
 
 Here is a list of Carbon Offset Retailers which we have compiled.
