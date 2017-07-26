@@ -19,7 +19,7 @@ Of course! Do all you can. Carbon offsets are for those emissions that are much 
 
 **3. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
 
-Legitimate providers will only put money into projects that meet some third-party standard. Some standards are stricter than others, but most are quite strong. Offsets act as a promise of reduced CO2, either by decreasing future emissions (renewable energy projects, for example) or sequestering emissions (forestry/tree planting).
+Legitimate providers will only put money into projects that meet some third-party standard. Some standards are stricter than others, but most are quite strong. ~~Offsets act as a promise of reduced CO2, either by decreasing future emissions (renewable energy projects, for example) or sequestering emissions (forestry/tree planting).~~ <-- Not sure if this is true actually.
 
 **4. What does "retiring" / "cancelling" a carbon offset unit mean?**
 
