@@ -28,6 +28,8 @@ Carbon offset projects either decrease future emissions or sequester existing on
 **5. When do my carbon offsets actually take effect?**
 
 According to the VCS, carbon offsets are only registered _after_ the avoidance or sequestration of emissions has already taken place. So when you buy a carbon offset which is registered with these standards, you are paying for carbon that has already been either removed from the atmosphere or prevented from entering the atmosphere. Beware of projects outside of the schemes which sell offsets which have not yet occurred (for example: Kolvidur)!
+Selling offsets which have not yet occurred is called "forward selling." This is risky and it is not recommended to purchase these kinds of offsets! 
+
 
 **6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
 
