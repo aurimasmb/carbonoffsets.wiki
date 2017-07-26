@@ -8,7 +8,7 @@ Carbon offset projects register with one of the main carbon offset standards org
 
 ### Types of Carbon Offsets
 
-There are two main kinds of carbon offset projects: projects which **avoid** carbon dioxide emissions, and projects which **sequester** carbon from the atmosphere, through forestry / land-use projects or carbon capture and storage. A key advantage of purchasing avoided emissions offsets is that these can be guaranteed to permanent - it is not possible for emissions reductions in the past to be undone. Carbon dioxide sequestered in forests, or in carbon capture and storage has a risk of being released back into the atmosphere through fire, future harvesting, or ecological change. 
+There are two main kinds of carbon offset projects: projects which **avoid** carbon dioxide emissions, and projects which **sequester** carbon from the atmosphere, through forestry / land-use projects or carbon capture and storage. A key advantage of purchasing avoided emissions offsets is that these can be guaranteed to permanent - it is not possible for emissions reductions in the past to be undone. Carbon dioxide sequestered in forests, or in carbon capture and storage has a risk of being released back into the atmosphere through fire, future harvesting, or ecological change. Both types of projects can have co-benefits, however - a mix of avoidance and sequestration projects is likely required to mitigate climate change.
 
 ### How Carbon Offsets Are Sold
 
