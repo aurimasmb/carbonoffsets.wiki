@@ -4,7 +4,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 
 The basic process is to:
 1. [**Calculate**](wiki/Calculate) your impact.
-2. [**Offset**](wiki/Offset) your impact through an offset provider (Note that our suggested providers will calculate your impact).
+2. [**Offset**](wiki/Offset) your impact through an offset provider (Note that our suggested providers will also calculate your impact).
 
 **Further Reading:**
 
