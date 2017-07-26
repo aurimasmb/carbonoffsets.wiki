@@ -84,6 +84,8 @@ http://cdm.unfccc.int/Reference/Procedures/reg_proc04.pdf
 
 The ICROA appears to forbid "forward-selling" (selling of offsets which have not yet occurred.) That means that if BP is complying, they should only be selling offsets that have already occurred.
 
+[ICROA Code of Best Practice for Carbon Management Services Technical Specification:](http://www.icroa.org/resources/Documents/icroa_cobp_tech_specs_2017.pdf)
+
 >Carbon credits retired by ICROA members for the purpose of offsetting their clients' greenhouse gas emissions shall be in accordance with the following principles:
 
 >2.1.1 Real: All emission reductions and removals and the project activities that generate them shall be proven to have genuinely taken place.
