@@ -3,8 +3,8 @@ Welcome to the carbonoffsets wiki!
 This is a guide for those interested in offsetting their personal carbon emissions from flying (or anything, really).
 
 The basic process is to:
-1. [Calculate](wiki/Calculate) your impact.
-2. [Offset](wiki/Offset) your impact through an offset provider (Note that our suggested providers will calculate your impact).
+1. [**Calculate**](wiki/Calculate) your impact.
+2. [**Offset**](wiki/Offset) your impact through an offset provider (Note that our suggested providers will calculate your impact).
 
 **Further Reading:**
 
