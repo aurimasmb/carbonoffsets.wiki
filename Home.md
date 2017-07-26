@@ -27,7 +27,7 @@ Carbon offset projects either decrease future emissions or sequester existing on
 
 **5. Are carbon offsets offset immediately, or are they offset over a period of time after they have been purchased?**
 
-dunno .lol
+According to the VCS, carbon offsets are only registered _after_ the avoidance or sequestration of emissions has already taken place. So when you buy a carbon offset which is registered with these standards, you are paying for carbon that has already been either removed from the atmosphere or prevented from entering the atmosphere. Beware of projects outside of the schemes which sell offsets which have not yet occurred (for example: Kolvidur)!
 
 **6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
 
