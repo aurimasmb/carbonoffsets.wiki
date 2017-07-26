@@ -1,6 +1,6 @@
 Once you know your impact, here's how you can offset it.
 
-## How the Carbon Offset Market Works
+## How the Voluntary Carbon Offset Market Works
 
 ### How Carbon Offsets are Created
 
