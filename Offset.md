@@ -30,7 +30,7 @@ _Here is a list of Carbon Offset Retailers:_
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
-_[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_ - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10).
+_[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10)._
 
 ## BP Target Neutral
 
