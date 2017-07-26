@@ -13,7 +13,7 @@ Here is a list of Carbon Offset Retailers which we have compiled.
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | | | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | [United Airlines](http://co2offsets.sustainabletravelinternational.org/ua/offsets)  | $10.00 or £7.80 | $1.50 (£1.16) or $5.10 (£3.91) | VCS  |  | |  |
 | [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 | | | |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
-| [CarbonFootprint.com](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  Yes  | | |
+| [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  Yes  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
