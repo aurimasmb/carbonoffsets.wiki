@@ -10,7 +10,7 @@ A quick overview of the standards organisation which provide accreditation for t
 |-----------------------------|---|-------|-------------------------------------------------------|---|
 | Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
 | Gold Standard               |   |       |                                                       |   |
-| Clean Development Mechanism |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    |   |
+| Clean Development Mechanism |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
 
 
 ## Verified Carbon Standard (VCS)
@@ -62,5 +62,11 @@ http://www.triplepundit.com/2010/10/cdm-criticism-surges-success-china/
 
 http://cdmpolicydialogue.org/research/1030_strengths.pdf
 
+
+#### CDM Crediting Period
+
+http://eea.epri.com/pdf/ghg-offset-policy-dialogue/workshop08/EPRI_Offsets_Wrkshp8_Background-Paper_Offset-Dvlpmnt-Approval-Processes_Final2_063010.pdf
+
+http://cdm.unfccc.int/Reference/Procedures/reg_proc04.pdf
 
 
