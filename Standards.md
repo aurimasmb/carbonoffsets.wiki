@@ -1,5 +1,7 @@
 A quick overview of the standards organisation which provide accreditation for the voluntary carbon offset market.
 
+some good notes: http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
+
 
 **Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
 
@@ -27,6 +29,9 @@ http://www.v-c-s.org/vcs-quality-assurance-principles/
 
 https://www.goldstandard.org/
 
+http://eartheasy.com/article_carbon_offsets.htm:
+
+>Because of the above concerns, an international standard for carbon offsets was developed to differentiate high quality offsets. Known as The Gold Standard, it ensures that key environmental criteria have been met by offset projects that carry its label. Significantly, only offsets from energy efficiency and renewable energy projects qualify for the Gold Standard, as these projects encourage a shift away from fossil fuel use and carry inherently low environmental risks. Tree planting projects are explicitly excluded by The Gold Standard.
 
 ## Clean Development Mechanism
 
