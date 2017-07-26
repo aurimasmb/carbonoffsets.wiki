@@ -69,10 +69,13 @@ http://cdmpolicydialogue.org/research/1030_strengths.pdf
 
 example projects: https://www.afdb.org/fileadmin/uploads/afdb/Documents/Generic-Documents/P2_Examples%20of%20CDM%20projects_AfDB_Dba_210911.pdf
 
-#### CDM Crediting Period
+## CDM Crediting Period
 
 http://eea.epri.com/pdf/ghg-offset-policy-dialogue/workshop08/EPRI_Offsets_Wrkshp8_Background-Paper_Offset-Dvlpmnt-Approval-Processes_Final2_063010.pdf
 
 http://cdm.unfccc.int/Reference/Procedures/reg_proc04.pdf
 
+## Quality Assurance Standard
 
+
+## ICROA
