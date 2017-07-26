@@ -6,8 +6,6 @@ Carbon offsets are sold by carbon offsetting projects which are monitored by [in
 
 You can see the [registry of carbon units  -- VCS here...](http://www.vcsprojectdatabase.org/#/vcus)
 
-**Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
-
 **Question: are the units that are sold ones which have already been definitely physically avoided / sequestered, or are some of them the promise to do so?**
 
 Here is a list of Carbon Offset Retailers which we have compiled.
