@@ -8,9 +8,9 @@ A quick overview of the standards organisation which provide accreditation for t
 
 |                             |   | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
-| Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
-| Gold Standard               |   |       |                                                       |   |
-| Clean Development Mechanism |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
+| **Verified Carbon Standard**    |   | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
+| **Gold Standard**               |   |       |                                                       |   |
+| **Clean Development Mechanism** |   | Certified Emissions Reductions (CER's) | Yes. CDM Registry.                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
 
 
 ## Verified Carbon Standard (VCS)
