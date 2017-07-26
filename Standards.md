@@ -62,6 +62,7 @@ http://www.triplepundit.com/2010/10/cdm-criticism-surges-success-china/
 
 http://cdmpolicydialogue.org/research/1030_strengths.pdf
 
+example projects: https://www.afdb.org/fileadmin/uploads/afdb/Documents/Generic-Documents/P2_Examples%20of%20CDM%20projects_AfDB_Dba_210911.pdf
 
 #### CDM Crediting Period
 
