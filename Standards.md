@@ -1,5 +1,10 @@
 A quick overview of the standards organisation which provide accreditation for the voluntary carbon offset market.
 
+
+**Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
+
+
+
 |                             |   | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
 | Verified Carbon Standard    |   | Verified Carbon Units (VCU's) | Yes. Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
