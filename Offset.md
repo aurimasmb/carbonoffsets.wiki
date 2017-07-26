@@ -18,7 +18,7 @@ Currently [there is no way for individuals to purchase offsets directly from car
 
 _Here is a list of Carbon Offset Retailers:_
 
-## Carbon Retailers
+# Carbon Retailers
 
 | Retailer | Price / Tonne [1][2] | Reference Price | Standards  | [QAS] | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
@@ -32,11 +32,7 @@ _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/
 
 _[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_ - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10).
 
-_[3] For more information on the QAS (Quality Assurance Standard) for carbon offset retailers, see: https://qascarbonneutral.com/wp-content/uploads/QAS_40pt_Carbon_Offset_Checklist_v2.1.pdf_
-
-ICROA approval http://www.icroa.org/Climate-Neutral-Now
-
-### BP Target Neutral
+## BP Target Neutral
 
 Every project which BP Target Neutral purchases offsets from comply with either the Verified Carbon Standard (VCS), Gold Standard, or the Clean Development Mechanism (CDM).
 
@@ -48,14 +44,14 @@ BP on providing an audit trail:
 
 [List of BP Target Neutral Carbon Offsetting Projects](https://www.bptargetneutral.com/uk/how-we-work/our-projects/)
 
-### United Airlines 
+## United Airlines 
 
 Still waiting to hear back from them on their high price and question of units being associated with project or not yet purchased???
 
-### Climate Care 
+## Climate Care 
 
 expensive units and some other concerns right?
 
-### Climate Footprint
+## Climate Footprint
 
-### Climate Neutral Now
+## Climate Neutral Now
