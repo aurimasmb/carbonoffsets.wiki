@@ -3,6 +3,8 @@ A quick overview of the standards organisation which provide accreditation for t
 some good notes: http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
 
 
+a good overview of how the process of offset registration and project lifecycle works: http://energyrecoverycouncil.org/wp-content/uploads/2016/05/120423-VanBrunt-carbon-offsets.pdf
+
 # Carbon Offset Standards
 
 
