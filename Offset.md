@@ -20,7 +20,7 @@ _Here is a list of Carbon Offset Retailers:_
 
 ## Carbon Retailers
 
-| Retailer | Price / Tonne | Reference Price | Standards  | [QAS] | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
+| Retailer | Price / Tonne [1][2] | Reference Price | Standards  | [QAS] | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | [United Airlines](http://co2offsets.sustainabletravelinternational.org/ua/offsets)  | $10.00 or £7.80 | $1.50 (£1.16) or $5.10 (£3.91) | VCS  |  |  |  |
