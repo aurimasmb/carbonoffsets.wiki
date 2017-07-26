@@ -14,20 +14,21 @@ Here is a list of Carbon Offset Retailers which we have compiled.
 
 ## Carbon Retailers
 
-| Retailer | Price / Tonne | Reference Price | Standards  | Emissions Calculation Methodology  |
-|---|---|---|---|---|
-| [BP Target Neutral](https://www.bptargetneutral.com/uk/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
-| [United Airlines](http://co2offsets.sustainabletravelinternational.org/ua/offsets)  | $10.00 or £7.80 | $1.50 (£1.16) or $5.10 (£3.91) | VCS  |   |
-| [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 |  |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
-| [CarbonFootprint.com](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |    |
+| Retailer | Price / Tonne | Reference Price | Standards  | QAS |  Emissions Calculation Methodology  |
+|---|---|---|---|---|---|
+| [BP Target Neutral](https://www.bptargetneutral.com/uk/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
+| [United Airlines](http://co2offsets.sustainabletravelinternational.org/ua/offsets)  | $10.00 or £7.80 | $1.50 (£1.16) or $5.10 (£3.91) | VCS  |  | |
+| [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 |  | |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
+| [CarbonFootprint.com](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  Yes  | |
+| [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |
 
-_Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
+_[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
-_Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_ - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10).
+_[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)_ - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10).
 
+_[3] For more information on the QAS (Quality Assurance Standard) for carbon offset retailers, see: https://qascarbonneutral.com/wp-content/uploads/QAS_40pt_Carbon_Offset_Checklist_v2.1.pdf_
 
-* Also add the CDM purchasing thing: https://offset.climateneutralnow.org/ - (ICROA approval http://www.icroa.org/Climate-Neutral-Now)
-* CarbonFootprint.com
+ICROA approval http://www.icroa.org/Climate-Neutral-Now
 
 ### BP Target Neutral
 
@@ -48,3 +49,7 @@ Still waiting to hear back from them on their high price and question of units b
 ### Climate Care 
 
 expensive units and some other concerns right?
+
+### Climate Footprint
+
+### Climate Neutral Now
