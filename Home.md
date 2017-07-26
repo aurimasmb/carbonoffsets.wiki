@@ -6,6 +6,10 @@ The basic process is to:
 1. [Calculate](wiki/Calculate) your impact.
 2. [Offset](wiki/Offset) your impact through an offset provider (Note that our suggested providers will calculate your impact).
 
+**Further Reading:**
+
+[Purchasing Carbon Offsets: A Guide For Canadian Consumers, Businesses and Organisation (2008)](http://www.davidsuzuki.org/publications/downloads/2009/climate_offset_guide.pdf)
+
 ## FAQ:
 
 **1. Are carbon offsets a scam?**
