@@ -1,6 +1,6 @@
 Welcome to the carbonoffsets wiki!
 
-This is a guide for those interested in offsetting their personal carbon emissions from flying (or anything, really).
+This is a guide for those interested in offsetting their personal carbon emissions from flying (or anything, really). We created this guide because the information available online for individuals looking to offset their personal emissions is often not clearly presented, out of date, or not impartial.
 
 The basic process is to:
 1. [**Calculate**](wiki/Calculate) your impact.
