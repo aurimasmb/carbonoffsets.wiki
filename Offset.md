@@ -32,7 +32,7 @@ _Here is a list of Carbon Offset Retailers which we have found to meet these bas
 | Retailer | Price / Tonne [1][2] | Reference Price | Standards  | [QAS](https://qascarbonneutral.com/) | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/plane/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
-| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~  | £7.80 | £1.16 or £3.91 | VCS  | No | No | None Provided? |
+| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~[3]  | £7.80 | £1.16 or £3.91 | VCS  | No | No | None Provided? |
 | [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 | | | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
@@ -40,6 +40,8 @@ _Here is a list of Carbon Offset Retailers which we have found to meet these bas
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
 _[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10)._
+
+_[3] We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not part of either the QAS or ICROA, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets._
 
 ## BP Target Neutral
 
