@@ -59,6 +59,8 @@ BP on providing an audit trail:
 
 Still waiting to hear back from them on their high price and question of units being associated with project or not yet purchased???
 
+Does allow for multiple legs to be added. But no support for just adding some tonnes from another source...
+
 ## Climate Care 
 
 expensive units and some other concerns right?
