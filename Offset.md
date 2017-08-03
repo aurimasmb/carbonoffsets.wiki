@@ -16,6 +16,10 @@ There are two main kinds of carbon offset projects: projects which **avoid** car
 
 Currently [there is no way for individuals to purchase offsets directly from carbon offsetting projects](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, additional, and are properly retired when purchased.
 
+### How to Buy High-Quality Offsets
+
+To ensure that you are purchasing offsets which are ver
+
 _Here is a list of Carbon Offset Retailers:_
 
 # Carbon Retailers
