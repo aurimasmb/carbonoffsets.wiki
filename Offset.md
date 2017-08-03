@@ -23,9 +23,9 @@ To ensure that you are purchasing offsets which result in permanent and  reducti
 1. Are the offsets sold by a reputable retailer which participates in a retailer quality assurance scheme such as ICROA or QAS?
 2. Are the offsets being sold created by projects which are accredited by one of the three major offset standards (VCS, Gold Standard, or CDM)?
 3. Are you purchasing carbon offsets which have already been created? See: Forward Selling.
-4. Is the price of the offsets reasonable compared to market data? You can check average market prices for carbon offsets here: [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#).
+4. Is the price of the offsets reasonable compared to market data? _You can check average market prices for carbon offsets here: [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)._
 
-_Here is a list of Carbon Offset Retailers:_
+_Here is a list of Carbon Offset Retailers which we have found to meet these basic requirements:_
 
 # Carbon Retailers
 
