@@ -14,11 +14,11 @@ There are two main kinds of carbon offset projects: projects which **avoid** car
 
 ### How Carbon Offsets Are Sold
 
-Currently WHAT ABOUT CDM SELLING? [there is no way for individuals to purchase offsets directly from carbon offsetting projects](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, additional, and are properly retired when purchased.
+Currently WHAT ABOUT CDM SELLING? [there is no way for individuals to purchase offsets directly from carbon offsetting projects](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, [additional](https://en.wikipedia.org/wiki/Additionality), and are properly retired when purchased.
 
 ### How to Buy High-Quality Offsets
 
-To ensure that you are purchasing offsets which result in permanent and additional reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
+To ensure that you are purchasing offsets which result in permanent and [additional](https://en.wikipedia.org/wiki/Additionality) reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
 
 1. Are the offsets sold by a reputable retailer which participates in a retailer quality assurance scheme such as ICROA or QAS?
 2. Are the offsets being sold created by projects which are accredited by one of the three major offset standards (VCS, Gold Standard, or CDM)?
