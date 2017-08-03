@@ -61,6 +61,8 @@ Still waiting to hear back from them on their high price and question of units b
 
 Does allow for multiple legs to be added. But no support for just adding some tonnes from another source...
 
+[Capricorn Ridge Wind Farm VCS Project Page](http://www.vcsprojectdatabase.org/#/project_details/468)
+
 ## Climate Care 
 
 expensive units and some other concerns right?
