@@ -18,7 +18,7 @@ Currently WHAT ABOUT CDM SELLING? [there is no way for individuals to purchase o
 
 ### How to Buy High-Quality Offsets
 
-To ensure that you are purchasing offsets which result in permanent and  reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
+To ensure that you are purchasing offsets which result in permanent and additional reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
 
 1. Are the offsets sold by a reputable retailer which participates in a retailer quality assurance scheme such as ICROA or QAS?
 2. Are the offsets being sold created by projects which are accredited by one of the three major offset standards (VCS, Gold Standard, or CDM)?
