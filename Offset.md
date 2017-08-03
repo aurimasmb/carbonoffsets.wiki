@@ -33,7 +33,7 @@ _Here is a list of Carbon Offset Retailers which we have found to meet these bas
 |---|---|---|---|---|---|---|
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/plane/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
-| [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 | | | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
+| [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | $3.00 or £2.30 | | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
 
@@ -68,6 +68,15 @@ Does allow for multiple legs to be added. But no support for just adding some to
 ## Climate Care 
 
 expensive units and some other concerns right?
+
+They only mention "some" of their projects. We would would like to know which projects specifically our payment goes to.
+
+Is there anyway to see the serial numbers of the offsets which we are purchasing?
+
+Which standards do your projects adhere to?
+
+
+
 
 ## Climate Footprint
 
