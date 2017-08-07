@@ -42,7 +42,7 @@ _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/
 
 _[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10)._
 
-_[3] We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not part of either the QAS or ICROA, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets._
+_[3] We cannot recommend purchasing offsets through the United Airlines Eco Skies carbon offset program. See Summary below._
 
 ## BP Target Neutral
 
@@ -50,9 +50,9 @@ _[3] We cannot recommend purchasing offsets through the United Eco Skies carbon 
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/BP.md)
 
-## United Airlines 
+## United Airlines Eco Skies
 
-**Summary:** never got back to us.
+**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not part of either the QAS or ICROA, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)
 
