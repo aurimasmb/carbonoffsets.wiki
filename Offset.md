@@ -70,4 +70,7 @@ See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## Climate Neutral Now
 
-**Summary:** 
+**Summary:** cool bc you can buy directly from projects. You also get serial numbers. However I still haven't found a way to verify these on the registry. The registry doesn't show purchases made using the online platform???
+
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)
+
