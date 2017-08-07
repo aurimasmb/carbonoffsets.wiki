@@ -48,7 +48,7 @@ _[3] We cannot recommend purchasing offsets through the United Airlines Eco Skie
 
 **Summary:** BP seems legit.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/BP.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)
 
 ## United Airlines Eco Skies
 
@@ -60,7 +60,7 @@ See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Off
 
 **Summary:** some sketchy issues. haven't heard back yet.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/Climate%20Care.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)
 
 ## Climate Footprint
 
