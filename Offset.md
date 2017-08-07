@@ -37,6 +37,7 @@ _Here is a list of Carbon Offset Retailers which we have found to meet these bas
 | [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | £2.30 | Gold Standard, VCS | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
+| [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) |  |  | VCS + ?? | ??   | ?? prolly not | ?? prolly not |
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
