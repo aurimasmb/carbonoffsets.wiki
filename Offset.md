@@ -46,58 +46,28 @@ _[3] We cannot recommend purchasing offsets through the United Eco Skies carbon 
 
 ## BP Target Neutral
 
-Every project which BP Target Neutral purchases offsets from comply with either the Verified Carbon Standard (VCS), Gold Standard, or the Clean Development Mechanism (CDM).
+**Summary:** BP seems legit.
 
-BP provides a convenient carbon calculator which allows for multiple flight legs to be added conveniently.
-
-BP retires its carbon offsets in bulk. 
-
-BP on providing an audit trail:
-
->Hi, we’ve spoken to the retirement team and this is something we would struggle to provide in terms of an audit trail. All offsets going through our online carbon calculator are grouped together and retired in bulk which means we wouldn’t be able to separate your flights in the registry and make a connection with a specific offset project. We do provide a full audit service for large volumes based on an invoice transaction ie. not via the online credit card calculator but this is usually for offset programmes around 4000+ tCO2e per year. If you are in that volume area then let us know.
-
-[List of BP Target Neutral Carbon Offsetting Projects](https://www.bptargetneutral.com/uk/how-we-work/our-projects/)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/BP.md)
 
 ## United Airlines 
 
-Still waiting to hear back from them on their high price and question of units being associated with project or not yet purchased???
+**Summary:** never got back to us.
 
-Does allow for multiple legs to be added. But no support for just adding some tonnes from another source...
-
-[Capricorn Ridge Wind Farm VCS Project Page](http://www.vcsprojectdatabase.org/#/project_details/468)
-
-Status: waiting on reply.
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)
 
 ## Climate Care 
 
-Major concerns: 
+**Summary:** some sketchy issues. haven't heard back yet.
 
-* Portfolio is not very diverse (only 4 projects, and only 1 of them has complete and uncontested information.)
-* Price is a bit high?
-
-Status: waiting on reply.
-
->Dear Climate Care carbon offsets team,
-
->We are two recent grantees of the Fulbright programme, a United States government-sponsored academic exchange program. We are currently researching ways in which our 2016-2017 cohort can offset our flight emissions from our travel over this past year. We are currently reviewing carbon offset retailers. We wondered if you might be able to clarify a few points on your individual carbon offset programme:
-
->1.	Is it possible to specify which projects we are purchasing offsets from? If not, will the offsets purchased now be exclusively from the four projects listed on the 2017 mixed portfolio page?
-a.	How you will be addressing the Gold Standard grievance review of the LifeStraw Carbon for Water project? 
-b.	Why is the Burn Stoves project not listed on the Markit registry? Is it possible to review the validation and verification info for this project elsewhere?
-c.	Could you please clarify which project the “India Wind” project refers to? Is this one of the Vaayu India Wind Power projects listed on the VCS Project Database or Markit Registry? If so, could you clarify which one (Gujarat, Tamilnadu, Rajasthan, etc.)?
->2.	Could you please confirm that all units being purchased have already been issued? 
->3.	Would it be possible to see the serial numbers of the carbon offsets units which we are purchasing, and receive proof of retirement when these units have been retired?
-
->Thanks very much for your help! We look forward to being in touch.
-
->Kind regards,
-
->Aurimas Bukaukas 
-Michael Donatti
-
-
-
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/Climate%20Care.md)
 
 ## Climate Footprint
 
+**Summary:** VCS projects seem fine. tree planting can't really be trusted. check on CER.
+
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Footprint/climatefootprint.md)
+
 ## Climate Neutral Now
+
+**Summary:** 
