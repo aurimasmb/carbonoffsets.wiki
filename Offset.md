@@ -16,15 +16,21 @@ There are two main kinds of carbon offset projects: projects which **avoid** car
 
 Currently WHAT ABOUT CDM SELLING? [there is no way for individuals to purchase offsets directly from carbon offsetting projects](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, [additional](https://en.wikipedia.org/wiki/Additionality), and are properly retired when purchased.
 
-### How to Buy High-Quality Offsets
+### How to Choose an Offset Retailer
 
-To ensure that you are purchasing offsets which result in permanent and [additional](https://en.wikipedia.org/wiki/Additionality) reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
-
-1. Are the offsets sold by a reputable retailer which participates in a retailer quality assurance scheme such as [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)?
+1. Does the retailer participate quality assurance scheme such as [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)?
 2. Are the offsets being sold created by projects which are accredited by one of the three major offset standards (VCS, Gold Standard, or CDM)?
 3. If the offset retailer is selling offsets from a porfolio of projects, is that portfolio sufficiently diverse to limit the risk of offsets being reversed, or from having been non-additional or miscalculated? 
 3. Can you guarantee that you are purchasing carbon offsets which have already been created? See: Forward Selling.
 4. Is the price of the offsets reasonable compared to market data? _You can check average market prices for carbon offsets here: [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)._
+5. Are the offsets purchased retired on your behalf within a reasonable time? (1 month to 1 year)
+
+### How to Choose an Offset Project
+
+To ensure that you are purchasing offsets which result in permanent and [additional](https://en.wikipedia.org/wiki/Additionality) reductions of carbon dioxide from the atmosphere, you should check for a few things when purchasing offsets:
+
+
+
 
 _Here is a list of Carbon Offset Retailers which we have found to meet these basic requirements:_
 
