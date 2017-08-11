@@ -1,6 +1,3 @@
-Frequently asked questions 
-
-
 **1. Are carbon offsets a scam?**
 
 Mention the VCS , gold standard, explain the voluntary carbon offsets market. Mention concerns about united?
