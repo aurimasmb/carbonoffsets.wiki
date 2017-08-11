@@ -44,8 +44,3 @@ Email us at:
 aurimasmb@gmail.com  
 michael.donatti@gmail.com
 
-**Further Reading:**
-
-* [Purchasing Carbon Offsets: A Guide For Canadian Consumers, Businesses and Organisation (2008)](http://www.davidsuzuki.org/publications/downloads/2009/climate_offset_guide.pdf)
-
-## FAQ:
