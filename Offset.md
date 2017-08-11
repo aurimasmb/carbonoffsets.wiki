@@ -28,9 +28,12 @@ To ensure that you are purchasing offsets which result in permanent and [additio
 
 
 
-_Here is a list of Carbon Offset Retailers which we have found to meet these basic requirements:_
 
 # Carbon Retailers
+
+We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend Cool Effect.org and BP Target Neutral. We had significant concerns with the transparency and offset quality of other retailers.
+
+See our notes below:
 
 | Retailer | Price / Tonne [1] | Reference Price [2] | Offset Standards  | [QAS](https://qascarbonneutral.com/) | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
