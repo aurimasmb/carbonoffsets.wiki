@@ -18,7 +18,7 @@ Voluntary carbon offsetting is still a relatively new and the market is not very
 
 1. There are established **standards** (VCS, Gold Standard, and CDM) which are doing an increasingly good job at enforcing quality requirements on carbon offsetting projects and retailers. 
 2. The carbon offset market is still not very convenient or transparent for _individuals_ seeking to offset their carbon emissions (businesses are better catered for). Individuals need to do their own **due diligence** to make sure that they are purchasing high-quality offsets at a reasonable price.
-3. Carbon offsets are **cheap!** At an average of $3.0 per tonne [Source (p. 8)](http://www.forest-trends.org/documents/files/doc_5591.pdf#), it would cost the average US citizen only $3.0 * 16.4 tonnes = $50.00 to offset their entire year's carbon emissions [Source](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.PC&country=#). 
+3. Carbon offsets are **cheap!** At an average of $3.0 per tonne [[Source (p. 8)]](http://www.forest-trends.org/documents/files/doc_5591.pdf#), it would cost the average US citizen only $3.0 * 16.4 tonnes = $50.00 to offset their entire year's carbon emissions [[Source]](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.PC&country=#). 
 
 ### Our Recommendation
 
