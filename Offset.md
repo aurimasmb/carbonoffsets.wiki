@@ -37,13 +37,13 @@ Carbon offsets should be:
 
 # Carbon Retailers
 
-We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend [Cool Effect.org] and [BP Target Neutral.] We had significant concerns with the transparency and offset quality of other retailers, and cannot recommend them.
+We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project) and [BP Target Neutral.](https://www.bptargetneutral.com/uk/calculate/cart) We had significant concerns with the transparency and offset quality of other retailers, and cannot recommend them.
 
 See our notes below:
 
 | Retailer | Price / Tonne [1] | Reference Price [2] | Offset Standards  | [QAS](https://qascarbonneutral.com/) | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
-| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/plane/) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
+| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart) | £2.83  | $3.00 or £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
 | [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | £2.30 | Gold Standard, VCS | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | $3.00 or £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
