@@ -16,10 +16,10 @@ Currently there are few ways for individuals to purchase offsets directly from c
 
 Carbon offsets should be:
 
-1. **Real**
-2. **Additional**
-3. **Permanent**
-4. **Verified**
+1. **Real:** Emissions were really avoided, or carbon dioxide was really sequestered.
+2. **Additional:** Avoided or sequestered emissions would not have occurred anyway if the project were not to be funded.
+3. **Permanent:** Any sequestered carbon dioxide has a very low likelihood of reentering the atmosphere.
+4. **Verified:** The offsets have been verified by a standards organisation.
 
 ### How to Choose an Offset Retailer
 
