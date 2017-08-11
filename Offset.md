@@ -26,7 +26,6 @@ Carbon offsets should be:
 1. Does the retailer participate quality assurance scheme such as [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)?
 2. If the offset retailer is selling offsets from a porfolio of projects, is that portfolio sufficiently diverse to limit the risk of offsets being reversed (loss of sequestered carbon, miscalculation of quantity / additionality)?
 3. Can you guarantee that you are purchasing carbon offsets which have already been created? See: Forward Selling.
-4. Is the price of the offsets reasonable compared to market data? _You can check average market prices for carbon offsets here: [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)._
 5. Are the offsets purchased retired on your behalf within a reasonable time? (1 month to 1 year)
 
 ### How to Choose an Offset Project
