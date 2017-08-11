@@ -37,7 +37,7 @@ Carbon offsets should be:
 
 # Carbon Retailers
 
-We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend Cool Effect.org and BP Target Neutral. We had significant concerns with the transparency and offset quality of other retailers.
+We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend [Cool Effect.org] and [BP Target Neutral.] We had significant concerns with the transparency and offset quality of other retailers, and cannot recommend them.
 
 See our notes below:
 
@@ -58,39 +58,49 @@ _[3] We cannot recommend purchasing offsets through the United Airlines Eco Skie
 
 ## BP Target Neutral
 
-**Summary:** BP seems legit.
+**Summary:** BP sells offsets through a regularly updated portfolio of projects. They cannot provide serial numbers. 
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
 
 ## United Airlines Eco Skies
 
 **Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not part of either the QAS or ICROA, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+
 
 ## Climate Care 
 
 **Summary:** some sketchy issues. haven't heard back yet.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+
 
 ## Climate Footprint
 
 **Summary:** VCS projects seem fine. tree planting can't really be trusted. check on CER.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Footprint/climatefootprint.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Footprint/climatefootprint.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+
 
 ## Climate Neutral Now
 
 **Summary:** cool bc you can buy directly from projects. You also get serial numbers. However I still haven't found a way to verify these on the registry. The registry doesn't show purchases made using the online platform???
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+
 
 ## Cool Effect
 
 **Summary:**
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
 
 # Further Reading
 
