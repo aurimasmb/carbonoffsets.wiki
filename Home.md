@@ -8,7 +8,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 **2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org**](https://www.cooleffect.org/take-action/support-a-project).**  
 **3. [**Tell us**](https://fulbrightcarbon2017.typeform.com/to/PXOFF8) how much you offset and which projects you chose!**  
 
-Let's see how much of our collective carbon footprint we can offset!
+_Let's see how much of our collective carbon footprint we can offset!_
 
 ## The Long Version
 
