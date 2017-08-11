@@ -48,7 +48,7 @@ See our notes below:
 | [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | £2.30 | Gold Standard, VCS | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
-| [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) |  |  | VCS + Gold Standard | ??   | ?? prolly not | ?? prolly not |
+| [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | £4.71 - £8.56 |  | VCS + Gold Standard | ??   | ?? prolly not | ?? prolly not |
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
