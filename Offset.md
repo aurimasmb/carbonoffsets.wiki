@@ -1,7 +1,3 @@
-Once you know your impact, here's how you can offset it.
-
-Learn a little about how the voluntary carbon offset works, and then choose a carbon offset retailer and buy some offsets!
-
 ## How the Voluntary Carbon Offset Market Works
 
 ### How Carbon Offsets are Created
