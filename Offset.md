@@ -10,7 +10,16 @@ There are two main kinds of carbon offset projects: projects which **avoid** car
 
 ### How Carbon Offsets Are Sold
 
-Currently WHAT ABOUT CDM SELLING? [there is no way for individuals to purchase offsets directly from carbon offsetting projects](http://www.v-c-s.org/project/vcs-program/registry-system/verified-carbon-units-vcus/), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, [additional](https://en.wikipedia.org/wiki/Additionality), and are properly retired when purchased.
+Currently there are few ways for individuals to purchase offsets directly from carbon offset projects (the only such system is the CDM-only [Climate Neutral Now platform](https://offset.climateneutralnow.org/)), so individuals seeking to offset their personal carbon emissions typically purchase from carbon retailers, who buy offsets in bulk from carbon offset projects and sell them on to individuals. Carbon retailers can voluntarily participate in retailer quality assurance schemes (like [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)) to provide confidence to consumers that they are selling offsets which are verified, permanent, [additional](https://en.wikipedia.org/wiki/Additionality), and are properly retired when purchased.
+
+### What makes a good Carbon Offset?
+
+Carbon offsets should be:
+
+1. **Real**
+2. **Additional**
+3. **Permanent**
+4. **Verified**
 
 ### How to Choose an Offset Retailer
 
