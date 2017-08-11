@@ -87,3 +87,7 @@ See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)
 
+# Further Reading
+
+* [Purchasing Carbon Offsets: A Guide For Canadian Consumers, Businesses and Organisation (2008)](http://www.davidsuzuki.org/publications/downloads/2009/climate_offset_guide.pdf)
+
