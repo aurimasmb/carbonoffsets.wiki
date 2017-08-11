@@ -100,7 +100,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 **Summary:**
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Cool%20Effect/cooleffectcorrespondence.md)
 
 # Further Reading
 
