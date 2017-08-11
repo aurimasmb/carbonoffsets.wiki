@@ -4,7 +4,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 
 ## TL;DR:
 
-1. Calculate your CO2 emissions in tonnes using the BP Target Neutral [**online calculator.**](https://www.bptargetneutral.com/uk/calculate/plane/)
+1. Calculate your total CO2 emissions in tonnes using the BP Target Neutral [**online calculator.**](https://www.bptargetneutral.com/uk/calculate/cart). _Click "Offset" to add a journey. You can add multiple journeys. You'll need to add up the CO2 emissions yourself. Don't checkout here!_
 2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org.**](https://www.cooleffect.org/take-action/support-a-project).
 3. [**Tell us**](https://fulbrightcarbon2017.typeform.com/to/PXOFF8) how much you offset and which projects you chose!
 
