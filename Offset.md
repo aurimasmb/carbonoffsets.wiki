@@ -84,7 +84,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 **Summary:** VCS projects seem fine. tree planting can't really be trusted. check on CER.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Footprint/climatefootprint.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate \Footprint/climatefootprintcorrespondence.md)
 
 
 ## Climate Neutral Now
