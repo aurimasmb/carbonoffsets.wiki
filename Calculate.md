@@ -8,14 +8,15 @@ Accurately calculating the carbon footprint you wish to offset is vital and chal
 
 Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset. Most of our recommended [providers](Offset) also have calculators built in.
 
-[CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)
 
-[climatecare.org](https://climatecare.org/calculator/)
 
-[myclimate](http://www.http://co2.myclimate.org/en/flight_calculators/new), which calculates emissions from a given flight trajectory.
 
-[CarbonFootprint.com](http://www.carbonfootprint.com/calculator.aspx), which will calculate footprint for everything from flights to houses to trains and so on.
-
-[Climate Neutral Now Calculator](http://climateneutralnow.org/Pages/calculator.aspx)
-
-[ICAO flight calculator](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)
+| Calculator        | Emissions Types | Notes | Methodology  |   |
+|-------------------|----------------------|-------------|---|---|
+|                   |                      |             |   |   |
+| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart#) |                      |             |   |   |
+| [Climate Care](https://climatecare.org/calculator/)      |                      |             |   |   |
+| [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |      will calculate footprint for everything from flights to houses to trains and so on.                |             |   |   |
+| [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)              |                      | [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       |   |   |
+| [MyClimate](http://www.http://co2.myclimate.org/en/flight_calculators/new)    |      |     |   |   |
+|  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |      |    |   |   |
