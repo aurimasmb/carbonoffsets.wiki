@@ -59,7 +59,7 @@ _[3] We cannot recommend purchasing offsets through the United Airlines Eco Skie
 
 ## BP Target Neutral
 
-**Summary:** BP sells offsets through a regularly updated portfolio of projects. They cannot provide serial numbers. 
+**Summary:** BP sells offsets through a regularly updated portfolio of projects, for a single rate. They do not provide serial numbers for offsets. Offsets are retired in bulk on an annual basis. 
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
