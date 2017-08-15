@@ -98,7 +98,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Cli
 
 ## Cool Effect
 
-**Summary:**
+**Summary:** Cool Effect is refreshing in its strong emphasis on transparency throughout its project selection and offset selling process. It is particularly encouraging that Cool Effect indicates explicitly what fraction of carbon offset purchase revenue it is taking for its own operations (%9.87). Cool Effect is the only retailer to provide this information. (It may be that the Climate Neutral Now does not charge anything above the cost of the offsets, but we haven't found info on this yet.)
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Cool%20Effect/cooleffectcorrespondence.md)
