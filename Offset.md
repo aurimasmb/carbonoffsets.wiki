@@ -90,10 +90,10 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## Climate Neutral Now
 
-**Summary:** cool bc you can buy directly from projects. You also get serial numbers. However I still haven't found a way to verify these on the registry. The registry doesn't show purchases made using the online platform???
+**Summary:** Climate Neutral Now is the Clean Development Mechanism voluntary carbon offsets marketplace for individual purchasers. A key advantage of this system is that it appears that you are able to purchase offsets directly from offset projects, and these are automatically "cancelled" (retired) on your behalf. You are provided serial numbers for the offset units you purchase (called Certified Emissions Reductions in the CDM standard). It appears that retirements made by individuals do not appear on the CDM registry, but can be viewed on the Climate Neutral Now website under ["Who Took Action"](https://offset.climateneutralnow.org/vchistory).
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Climate%20Neutral%20Now/climateneutralnowcorrespondence.md)
 
 
 ## Cool Effect
