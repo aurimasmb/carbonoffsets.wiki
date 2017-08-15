@@ -46,7 +46,7 @@ See our notes below:
 |---|---|---|---|---|---|---|
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart) | £2.83  | £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
 | ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
-| [Climate Care](https://climatecare.org/calculator/)  |  £7.42 | £2.30 | Gold Standard, VCS | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) |  [Emissions Methodology](http://climatecare.org/calculator-methodology/) |
+| ~~[Climate Care](https://climatecare.org/calculator/)~~  | ~~£7.42~~ | ~~£2.30~~ | ~~Gold Standard, VCS~~ | ~~No~~ | ~~[Yes](http://www.icroa.org/ICROA-Audit-Status)~~ |  ~~[Emissions Methodology](http://climatecare.org/calculator-methodology/)~~ |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
 | [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | £4.71 - £8.56 | £2.30  | VCS + Gold Standard | No  | No | n/a |
@@ -74,10 +74,10 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## Climate Care 
 
-**Summary:** some sketchy issues. haven't heard back yet.
+**Summary:** We cannot recommmend Climate Care for purchasing offsets. Climate Care has a very small portfolio of projects (only 4.) One of these projects, LifeStraw Carbon for Water, has had an official grievance against it by independent journalists. We weren't able to find a further two of the projects in the relevant carbon registry. Climate Care did not respond to our questions by email.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecarecorrespondence.md)
 
 
 ## Climate Footprint
