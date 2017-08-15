@@ -1,7 +1,6 @@
+_Note: these notes are incomplete! If you'd like to contribute, shoot us an email at michael.donatti@gmail.com and aurimasmb@gmail.com_
+
 There are two kinds of standards which are relevant in the voluntary carbon offsets market: carbon offset standards (like VCS, Gold Standard, and CDM), and carbon offset retailer standards (like QAS, ICROA, Sustainable Business Network). 
-
-
-
 
 # Carbon Offset Standards
 
