@@ -2,11 +2,12 @@
 
 ### How Carbon Offsets are Created
 
-Carbon offset projects register with one of the main carbon offset standards organisations (VCS, Gold Standard, or CDM). If they are validated according to the requirements of the standard by one of the [independent auditors](http://database.v-c-s.org/verification-validation/what-vvb) accredited with that standard organisation, they are then allowed to apply to register carbon offsets. Carbon offsets are calculated according to standard methodologies developed by the standards organisations, and must again be verified by the independent auditors associated with that standard. Carbon offsets are calculated by subtracting the emissions that took place when the project was in place, compared to a theoretical baseline of emissions which would have occurred if the project had not take place. These offsets are then registered in a the registry associated with that standard, and can be sold to an organisation or government. Offsets are typically measured in units of tonnes of carbon dioxide offset. 
+Carbon offset projects register with one of the main carbon offset standards organisations ([VCS](
+http://www.v-c-s.org/), [Gold Standard](https://www.goldstandard.org/), or [CDM](https://cdm.unfccc.int/)). If they are validated according to the requirements of the standard by one of the [independent auditors](http://database.v-c-s.org/verification-validation/what-vvb) accredited with that standard organisation, they are then allowed to apply to register carbon offsets. Carbon offsets are calculated according to standard methodologies developed by the standards organisations, and must again be verified by the independent auditors associated with that standard. Carbon offsets are calculated by subtracting the emissions that took place when the project was in place, compared to a theoretical baseline of emissions which would have occurred if the project had not take place. These offsets are then registered in a the registry associated with that standard, and can be sold to an organisation or government. Offsets are typically measured in units of tonnes of carbon dioxide offset. 
 
 ### Types of Carbon Offsets
 
-There are two main kinds of carbon offset projects: projects which **avoid** carbon dioxide emissions, and projects which **sequester** carbon from the atmosphere, through forestry / land-use projects or carbon capture and storage. A key advantage of purchasing avoided emissions offsets is that these can be guaranteed to permanent - it is not possible for emissions reductions in the past to be undone. Carbon dioxide sequestered in forests, or in carbon capture and storage has a risk of being released back into the atmosphere through fire, future harvesting, or ecological change. Both types of projects can have co-benefits, however. A mix of both avoidance and sequestration projects is likely required to be effective in slowing climate change.
+There are two main kinds of carbon offseting projects: projects which **avoid** carbon dioxide emissions, and projects which **sequester** carbon from the atmosphere, through forestry / land-use projects or carbon capture and storage. A key advantage of purchasing avoided emissions offsets is that these can be guaranteed to permanent - it is not possible for emissions reductions in the past to be undone. Carbon dioxide sequestered in forests, or in carbon capture and storage has a risk of being released back into the atmosphere through fire, future harvesting, or ecological change. Both types of projects can have co-benefits, however. A mix of both avoidance and sequestration projects is likely required for effectively slowing climate change.
 
 ### How Carbon Offsets Are Sold
 
@@ -16,22 +17,22 @@ Currently there are few ways for individuals to purchase offsets directly from c
 
 Carbon offsets should be:
 
-1. **Real:** Emissions were really avoided, or carbon dioxide was really sequestered.
-2. **Additional:** Avoided or sequestered emissions would not have occurred anyway if the project were not to be funded.
+1. **Real:** Carbon dioxide emissions were really avoided, or carbon dioxide was really sequestered.
+2. [**Additional:**](https://en.wikipedia.org/wiki/Additionality) Avoided or sequestered emissions would not have occurred anyway if the project were not to be funded.
 3. **Permanent:** Any sequestered carbon dioxide has a very low likelihood of reentering the atmosphere.
-4. **Verified:** The offsets have been verified by a standards organisation.
+4. **Verified:** The offsets have been verified by a standards organisation (VCS, Gold Standard, or CDM).
 
 ### How to Choose an Offset Retailer
 
 1. Does the retailer participate quality assurance scheme such as [ICROA](http://icroa.org/) or [QAS](https://qascarbonneutral.com/)?
 2. If the offset retailer is selling offsets from a porfolio of projects, is that portfolio sufficiently diverse to limit the risk of offsets being reversed (loss of sequestered carbon, miscalculation of quantity / additionality)?
-3. Can you guarantee that you are purchasing carbon offsets which have already been created? See: Forward Selling.
+3. Can you guarantee that you are purchasing carbon offsets which have already been created? See: [Forward Selling](http://www.co2offsetresearch.org/consumer/contracts.html).
 5. Are the offsets purchased retired on your behalf within a reasonable time? (1 month to 1 year)
 
 ### How to Choose an Offset Project
 
 1. Is the project accredited by one of the three major offset standards (VCS, Gold Standard, or CDM)?
-2. Does the project have co-benefits, and do these align with your priorities?
+2. Does the project have [co-benefits](https://en.wikipedia.org/wiki/Carbon_offset#Co-benefits), and do these align with your priorities?
 3. Is the price of the offsets reasonable compared to market data? _You can check average market prices for carbon offsets here: [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#)._
 
 
