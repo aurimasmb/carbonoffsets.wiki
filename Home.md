@@ -35,6 +35,8 @@ If you'd like to learn more, check out our notes on:
 * [Standards](wiki/Standards)
 * [Policy](wiki/Policy)
 
+Or, check out the [FAQ](wiki/FAQ).
+
 ### Contribute
 
 If you'd like to contribute to the wiki, let us know! 
