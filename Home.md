@@ -22,13 +22,13 @@ _For a good overview, check out the [Offset page](wiki/Offset)._
 2. The carbon offset market is still not very convenient or transparent for _individuals_ seeking to offset their carbon emissions (businesses are better catered for). Individuals need to do their own **due diligence** to make sure that they are purchasing high-quality offsets at a reasonable price.
 3. Carbon offsets are **cheap!** At an average of $3.0 per tonne [(Source (p. 8))](http://www.forest-trends.org/documents/files/doc_5591.pdf#), it would cost the average US citizen only $3.0 * 16.4 tonnes ~= $50.00 to offset their entire year's carbon emissions [(Source)](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.PC&country=#). 
 
-### Our Recommendation
+### Our Recommendation:
 
 We _do_ think that carbon offsets are an effective way to reduce your personal contribution to climate change, as long as you are critical and careful about where you purchase your offsets from. 
 
 Of course, offsetting should only be _a part of your plan_ to reduce your impact. In many cases the most effective reductions come from lifestyle choices which directly reduce your emissions.
 
-### Learn More
+### Learn More:
 
 If you'd like to learn more, check out our notes on:
 
@@ -39,7 +39,7 @@ If you'd like to learn more, check out our notes on:
 
 Or, check out the [FAQ](wiki/FAQ).
 
-### Contribute
+### Contribute:
 
 If you'd like to contribute to the wiki, let us know! 
 
