@@ -1,3 +1,5 @@
+_Note: these notes are incomplete! If you'd like to contribute, shoot us an email at michael.donatti@gmail.com and aurimasmb@gmail.com_
+
 **1. Are carbon offsets a scam?**
 
 Mention the VCS , gold standard, explain the voluntary carbon offsets market. Mention concerns about united?
