@@ -51,7 +51,7 @@ We've reviewed some of the major carbon offset retailers serving individuals see
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
-_[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) For retailers / platforms offering multiple projects / portfolios, the reference price is the average price of all voluntary offsets ($3.00 = £2.30). For United Eco-Skies, which lists a wind energy project and a deforestation prevention project, references prices are the average prices for offsets of these project types as reported in the SOVCM 2017 report.
+_[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) For retailers / platforms offering multiple projects / portfolios, the reference price is the average price of all voluntary offsets ($3.00 = £2.30). For United Eco-Skies, which lists a wind energy project and a deforestation prevention project, references prices are the average prices for offsets of these project types as reported in the SOVCM 2017 report._
 
 
 ## Cool Effect
