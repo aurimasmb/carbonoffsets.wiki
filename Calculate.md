@@ -15,3 +15,5 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 [CarbonFootprint.com](http://www.carbonfootprint.com/calculator.aspx), which will calculate footprint for everything from flights to houses to trains and so on.
 
 [Climate Neutral Now Calculator](http://climateneutralnow.org/Pages/calculator.aspx)
+
+[ICAO flight calculator](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)
