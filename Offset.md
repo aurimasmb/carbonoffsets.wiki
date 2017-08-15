@@ -44,12 +44,12 @@ See our notes below:
 
 | Retailer | Price / Tonne [1] | Reference Price [2] | Offset Standards  | [QAS](https://qascarbonneutral.com/) | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
-| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart) | £2.83  | £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
-| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
-| ~~[Climate Care](https://climatecare.org/calculator/)~~  | ~~£7.42~~ | ~~£2.30~~ | ~~Gold Standard, VCS~~ | ~~No~~ | ~~[Yes](http://www.icroa.org/ICROA-Audit-Status)~~ |  ~~[Emissions Methodology](http://climatecare.org/calculator-methodology/)~~ |
-| [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
-| [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
 | [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | £4.71 - £8.56 | £2.30  | VCS + Gold Standard | No  | No | n/a |
+| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart) | £2.83  | £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
+| [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
+| [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
+| ~~[Climate Care](https://climatecare.org/calculator/)~~  | ~~£7.42~~ | ~~£2.30~~ | ~~Gold Standard, VCS~~ | ~~No~~ | ~~[Yes](http://www.icroa.org/ICROA-Audit-Status)~~ |  ~~[Emissions Methodology](http://climatecare.org/calculator-methodology/)~~ |
+| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
@@ -57,35 +57,22 @@ _[2] Reference prices are taken from [State of the Voluntary Carbon Markets Repo
 
 _[3] We cannot recommend purchasing offsets through the United Airlines Eco Skies carbon offset program. See Summary below._
 
+
+
+## Cool Effect
+
+**Summary:** Cool Effect is refreshing in its strong emphasis on transparency throughout its project selection and offset selling process. It is particularly encouraging that Cool Effect indicates explicitly what fraction of carbon offset purchase revenue it is taking for its own operations (%9.87). Cool Effect is the only retailer to provide this information. (It may be that the Climate Neutral Now does not charge anything above the cost of the offsets, but we haven't found info on this yet.) Cool Effect does not provide serial numbers for individual purchases, however. We recommend purchasing offsets from Cool Effect as they appear to have the highest standards of transparency and quality assurance.
+
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Cool%20Effect/cooleffect.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Cool%20Effect/cooleffectcorrespondence.md)
+
+
 ## BP Target Neutral
 
 **Summary:** BP sells offsets through a regularly updated portfolio of projects, for a single rate. They do not provide serial numbers for offsets. Offsets are retired in bulk on an annual basis. 
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
-
-## United Airlines Eco Skies
-
-**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is accredited by any carbon offset retailer standards body, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets. Furthermore, it was unclear whether offsets purchased through United were actually from the projects specified on their website.
-
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
-
-
-## Climate Care 
-
-**Summary:** We cannot recommmend Climate Care for purchasing offsets. Climate Care has a very small portfolio of projects (only four.) One of these projects, LifeStraw Carbon for Water, has had an [official grievance](https://www.goldstandard.org/our-work/grievances/sustainable-deployment-lifestraw-family-rural-kenya-gs886) filed against it - allegedly the carbon offsets issued by this project were not additional. We weren't able to find a further two of the projects in the relevant carbon registry. Climate Care did not respond to our questions by email.
-
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecarecorrespondence.md)
-
-
-## Carbon Footprint
-
-**Summary:** Carbon Footprint provides various portfolio options for purchasing. They have offered to provide us with serial numbers and proof of retirement. Their offsets are slightly more expensive than what might be expected for the voluntary carbon market. We do not recommend purchasing their "tree planting" offsets, which supposedly fund both tree planting projects as well as conventional carbon offset units. These tree planting projects do not appear to be accredited by any standards agency - there is no guarantee that they will provide real benefits, not to mention no information about exactly how Carbon Footprint the money you direct towards these projects. Overall we do not endorse Carbon Footprint, but it seems that they do meet the minimum standards required of a carbon offset retailer.
-
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprint.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprintcorrespondence.md)
 
 
 ## Climate Neutral Now
@@ -96,12 +83,31 @@ See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Climate%20Neutral%20Now/climateneutralnowcorrespondence.md)
 
 
-## Cool Effect
+## Carbon Footprint
 
-**Summary:** Cool Effect is refreshing in its strong emphasis on transparency throughout its project selection and offset selling process. It is particularly encouraging that Cool Effect indicates explicitly what fraction of carbon offset purchase revenue it is taking for its own operations (%9.87). Cool Effect is the only retailer to provide this information. (It may be that the Climate Neutral Now does not charge anything above the cost of the offsets, but we haven't found info on this yet.)
+**Summary:** Carbon Footprint provides various portfolio options for purchasing. They have offered to provide us with serial numbers and proof of retirement. Their offsets are slightly more expensive than what might be expected for the voluntary carbon market. We do not recommend purchasing their "tree planting" offsets, which supposedly fund both tree planting projects as well as conventional carbon offset units. These tree planting projects do not appear to be accredited by any standards agency - there is no guarantee that they will provide real benefits, not to mention no information about exactly how Carbon Footprint the money you direct towards these projects. Overall we do not endorse Carbon Footprint, but it seems that they do meet the minimum standards required of a carbon offset retailer.
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Neutral%20Now/climateneutralnow.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Cool%20Effect/cooleffectcorrespondence.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprint.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprintcorrespondence.md)
+
+
+
+## Climate Care 
+
+**Summary:** We cannot recommmend Climate Care for purchasing offsets. Climate Care has a very small portfolio of projects (only four.) One of these projects, LifeStraw Carbon for Water, has had an [official grievance](https://www.goldstandard.org/our-work/grievances/sustainable-deployment-lifestraw-family-rural-kenya-gs886) filed against it - allegedly the carbon offsets issued by this project were not additional. We weren't able to find a further two of the projects in the relevant carbon registry. Climate Care did not respond to our questions by email.
+
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecarecorrespondence.md)
+
+
+## United Airlines Eco Skies
+
+**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is accredited by any carbon offset retailer standards body, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets. Furthermore, it was unclear whether offsets purchased through United were actually from the projects specified on their website.
+
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
+
+
 
 # Further Reading
 
