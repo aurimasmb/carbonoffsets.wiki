@@ -67,7 +67,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## BP Target Neutral
 
-**Summary:** BP sells offsets through a regularly updated portfolio of projects, for a single rate. They do not provide serial numbers for offsets. Offsets are retired in bulk on an annual basis. 
+**Summary:** BP Target Neutral sells offsets through a regularly updated portfolio of projects, for a single rate. They do not provide serial numbers for offsets. Offsets are retired in bulk on an annual basis. BP Target Neutral did reply to our questions over email. See correspondence for details.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bp.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
