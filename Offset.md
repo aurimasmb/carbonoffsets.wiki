@@ -40,8 +40,6 @@ Carbon offsets should be:
 
 We've reviewed some of the major carbon offset retailers serving individuals seeking to offset their carbon. Out of this list, we can only only recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project) and [BP Target Neutral.](https://www.bptargetneutral.com/uk/calculate/cart) We had significant concerns with the transparency and offset quality of other retailers, and cannot recommend them.
 
-See our notes below:
-
 | Retailer | Price / Tonne [1] | Reference Price [2] | Offset Standards  | Retailer Standard | Proof of Retirement |  
 |---|---|---|---|---|---|
 | [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | By project: £4.71 - £8.56 | £2.30  | VCS / Gold Standard / CAR  | None? | None | 
