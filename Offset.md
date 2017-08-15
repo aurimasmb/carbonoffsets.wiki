@@ -85,7 +85,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 **Summary:** Carbon Footprint provides various portfolio options for purchasing. They have offered to provide us with serial numbers and proof of retirement. Their offsets are slightly more expensive than what might be expected for the voluntary carbon market. We do not recommend purchasing their "tree planting" offsets, which supposedly fund both tree planting projects as well as conventional carbon offset units. These tree planting projects do not appear to be accredited by any standards agency - there is no guarantee that they will provide real benefits, not to mention no information about exactly how Carbon Footprint the money you direct towards these projects. Overall we do not endorse Carbon Footprint, but it seems that they do meet the minimum standards required of a carbon offset retailer.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprint.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon \Footprint/carbonfootpringcorrespondence.md)
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprintcorrespondence.md)
 
 
 ## Climate Neutral Now
