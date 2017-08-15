@@ -44,9 +44,9 @@ See our notes below:
 
 | Retailer | Price / Tonne [1] | Reference Price [2] | Offset Standards  | [QAS](https://qascarbonneutral.com/) | [ICROA](http://icroa.org/) |  Emissions Calculation Methodology  |
 |---|---|---|---|---|---|---|
-| [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | By Project: £4.71 - £8.56 | £2.30  | VCS + Gold Standard | No  | No | n/a |
+| [Cool Effect](https://www.cooleffect.org/take-action/support-a-project) | By project: £4.71 - £8.56 | £2.30  | VCS / Gold Standard / CAR  | No  | No | N/A |
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart) | £2.83  | £2.30 | VCS / CDM / Gold Standard | No | [Yes](http://www.icroa.org/ICROA-Audit-Status) | [Emissions Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |
-| [Carbon Neutral Now](https://offset.climateneutralnow.org/) | By Project:  | £2.30 | CDM | N/A  | N/A | N/A |
+| [Carbon Neutral Now](https://offset.climateneutralnow.org/) | By project: £0.31 - £6.36  | £2.30 | CDM | N/A  | N/A | N/A |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | By Portfolio:  | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | ~~[Climate Care](https://climatecare.org/calculator/)~~  | ~~£7.42~~ | ~~£2.30~~ | ~~Gold Standard, VCS~~ | ~~No~~ | ~~[Yes](http://www.icroa.org/ICROA-Audit-Status)~~ |  ~~[Emissions Methodology](http://climatecare.org/calculator-methodology/)~~ |
 | ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
