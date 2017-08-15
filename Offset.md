@@ -49,13 +49,11 @@ See our notes below:
 | [Carbon Neutral Now](https://offset.climateneutralnow.org/) |  |  | CDM + ? | ??   | |  |
 | [Carbon Footprint](http://www.carbonfootprint.com/carbonoffset.html) | $11.46 | £2.30 | VCS / CDM / Gold Standard |  [Yes](https://qascarbonneutral.com/best-carbon-offsets/)  | | |
 | ~~[Climate Care](https://climatecare.org/calculator/)~~  | ~~£7.42~~ | ~~£2.30~~ | ~~Gold Standard, VCS~~ | ~~No~~ | ~~[Yes](http://www.icroa.org/ICROA-Audit-Status)~~ |  ~~[Emissions Methodology](http://climatecare.org/calculator-methodology/)~~ |
-| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~ [3]  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
+| ~~[United Airlines Eco Skies](http://co2offsets.sustainabletravelinternational.org/ua/offsets)~~  | ~~£7.80~~ | ~~£1.16 or £3.91~~ | ~~VCS~~  | ~~No~~ | ~~No~~ | ~~None Provided~~ |
 
 _[1] Carbon Prices calculated using this [Spreadsheet.](https://docs.google.com/spreadsheets/d/1ectCQTRMKzMlgV0yDgbKjDXENRO9p-RCFiUpMnurfx8/pubhtml)_
 
 _[2] Reference prices are taken from [State of the Voluntary Carbon Markets Report 2017.](http://www.forest-trends.org/documents/files/doc_5591.pdf#) - BP and ClimateCare do not give specific projects, so $3 is the average across offsets (p.8 of doc); for United, reference prices are for wind projects (p.11) and forestry and land use (p.10)._
-
-_[3] We cannot recommend purchasing offsets through the United Airlines Eco Skies carbon offset program. See Summary below._
 
 
 
