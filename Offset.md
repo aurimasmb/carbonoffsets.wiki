@@ -74,7 +74,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## Climate Care 
 
-**Summary:** We cannot recommmend Climate Care for purchasing offsets. Climate Care has a very small portfolio of projects (only 4.) One of these projects, LifeStraw Carbon for Water, has had an official grievance against it by independent journalists. We weren't able to find a further two of the projects in the relevant carbon registry. Climate Care did not respond to our questions by email.
+**Summary:** We cannot recommmend Climate Care for purchasing offsets. Climate Care has a very small portfolio of projects (only four.) One of these projects, LifeStraw Carbon for Water, has had an official grievance against it by independent journalists. We weren't able to find a further two of the projects in the relevant carbon registry. Climate Care did not respond to our questions by email.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecare.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecarecorrespondence.md)
