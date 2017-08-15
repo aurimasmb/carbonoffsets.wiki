@@ -66,7 +66,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## United Airlines Eco Skies
 
-**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not part of either the QAS or ICROA, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets.
+**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is accredited by any carbon offset retailer standards body, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets. Furthermore, it was unclear whether offsets purchased through United were actually from the projects specified on their website.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/BP/bpcorrespondence.md)
@@ -80,12 +80,12 @@ See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Care/climatecarecorrespondence.md)
 
 
-## Climate Footprint
+## Carbon Footprint
 
-**Summary:** VCS projects seem fine. tree planting can't really be trusted. check on CER.
+**Summary:** Carbon Footprint provides various portfolio options for purchasing. They have offered to provide us with serial numbers and proof of retirement. The 
 
-See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate%20Footprint/climatefootprint.md)  
-See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Climate \Footprint/climatefootprintcorrespondence.md)
+See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon%20Footprint/carbonfootprint.md)  
+See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/Carbon \Footprint/carbonfootpringcorrespondence.md)
 
 
 ## Climate Neutral Now
