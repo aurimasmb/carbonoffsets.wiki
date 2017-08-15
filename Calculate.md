@@ -14,9 +14,10 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 | Calculator        | Emissions Types | Notes | Methodology  |   |
 |-------------------|----------------------|-------------|---|---|
 |                   |                      |             |   |   |
-| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart#) |                      |             |   |   |
-| [Climate Care](https://climatecare.org/calculator/)      |                      |             |   |   |
-| [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |      will calculate footprint for everything from flights to houses to trains and so on.                |             |   |   |
-| [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)              |                      | [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       |   |   |
-| [MyClimate](http://www.http://co2.myclimate.org/en/flight_calculators/new)    |      |     |   |   |
-|  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |      |    |   |   |
+| [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart#) |      |     |   |   |
+| [Climate Care](https://climatecare.org/calculator/)      |          |     |   |   |
+| [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |  will calculate footprint for everything from flights to houses to trains and so on.                |       |   |   |
+| [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)   |  | Annoyingly doesn't allow you to change the origin airport on flights after the first leg has been added. |||   
+| [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       |||||
+| [MyClimate](http://www.http://co2.myclimate.org/en/flight_calculators/new)    |  |    |   |   |
+|  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |    |    |   |   |
