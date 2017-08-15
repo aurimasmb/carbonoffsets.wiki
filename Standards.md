@@ -8,15 +8,13 @@ There are two kinds of standards which are relevant in the voluntary carbon offs
 
 |                             |  Region  | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
-| [**Verified Carbon Standard**](http://www.v-c-s.org/)    | Global  | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
-| [**Gold Standard**](https://www.goldstandard.org/
-))               | Global  |       |                                                       |   |
-| [**Clean Development Mechanism**](https://cdm.unfccc.int/
-) | Global (or only participating countries in Kyoto?)  | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
-| [**Climate Action Reserve**](http://www.climateactionreserve.org/) | California?  |  |    |   |
+| **[Verified Carbon Standard](http://www.v-c-s.org/)**    | Global  | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
+| **[Gold Standard](https://www.goldstandard.org/)**               | Global  |       |                                                       |   |
+| **[Clean Development Mechanism](https://cdm.unfccc.int/)** | Global (or only participating countries in Kyoto?)  | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
+| **[Climate Action Reserve](http://www.climateactionreserve.org/)** | California?  |  |    |   |
 
 ## Verified Carbon Standard (VCS)
-)
+
 
 http://www.v-c-s.org/vcs-quality-assurance-principles/
 
