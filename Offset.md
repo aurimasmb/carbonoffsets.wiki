@@ -97,7 +97,7 @@ See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Off
 
 ## United Airlines Eco Skies
 
-**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is accredited by any carbon offset retailer standards body, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets. Furthermore, it was unclear whether offsets purchased through United were actually from the projects specified on their website.
+**Summary:** We cannot recommend purchasing offsets through the United Eco Skies carbon offset program. The program is not accredited by any carbon offset retailer standards body, provides no emissions methodology, and did not respond to our questions about the unexpectedly high costs of its offsets. Furthermore, it was unclear whether offsets purchased through United were actually from the projects specified on their website.
 
 See [detailed notes.](https://github.com/aurimasmb/carbonoffsets/tree/master/Offset%20Retailers/United/united.md)  
 See [correspondence.](https://github.com/aurimasmb/carbonoffsets/blob/master/Offset%20Retailers/United/unitedcorrespondence.md)
