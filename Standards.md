@@ -6,40 +6,27 @@ There are two kinds of standards which are relevant in the voluntary carbon offs
 # Carbon Offset Standards
 
 
-|                             |   | Units | Registry                                              | Independent Auditors  |
+|                             |  Region  | Units | Registry                                              | Independent Auditors  |
 |-----------------------------|---|-------|-------------------------------------------------------|---|
-| **Verified Carbon Standard**    |   | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
-| **Gold Standard**               |   |       |                                                       |   |
-| **Clean Development Mechanism** |   | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
-| [**Climate Action Reserve**](http://www.climateactionreserve.org/) |   | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
-
-
-
-**Question: Do Gold Standard and CDM have 3rd-party auditors or do they use a different system?**
-
-**Question: Do Gold Standard and CDM have a crediting period style carbon offsets system?**
+| [**Verified Carbon Standard**](http://www.v-c-s.org/)    | Global  | Verified Carbon Units (VCU's) | [Yes.](http://www.vcsprojectdatabase.org/#/vcus) Two independent registry providers: APX, Markit. | Yes, see: [Validating / Verifying Bodies VVB's](http://database.v-c-s.org/verification-validation/what-vvb) |
+| [**Gold Standard**](https://www.goldstandard.org/
+))               | Global  |       |                                                       |   |
+| [**Clean Development Mechanism**](https://cdm.unfccc.int/
+) | Global (or only participating countries in Kyoto?)  | Certified Emissions Reductions (CER's) | Yes. [CDM Registry](http://cdm.unfccc.int/Registry/index.html).                                    | Yes. [Designated Operational Entitites](https://cdm.unfccc.int/filestorage/e/x/t/extfile-20170502114945594-reg_stan06.pdf/reg_stan06.pdf?t=Z0J8b3RveTllfDCJbSINWfUw7Qsre506z5br)  |
+| [**Climate Action Reserve**](http://www.climateactionreserve.org/) | California?  |  |    |   |
 
 ## Verified Carbon Standard (VCS)
-
-http://www.v-c-s.org/
+)
 
 http://www.v-c-s.org/vcs-quality-assurance-principles/
 
-
-
-
-
 ## Gold Standard
 
-https://www.goldstandard.org/
-
-http://eartheasy.com/article_carbon_offsets.htm:
+From http://eartheasy.com/article_carbon_offsets.htm:
 
 >Because of the above concerns, an international standard for carbon offsets was developed to differentiate high quality offsets. Known as The Gold Standard, it ensures that key environmental criteria have been met by offset projects that carry its label. Significantly, only offsets from energy efficiency and renewable energy projects qualify for the Gold Standard, as these projects encourage a shift away from fossil fuel use and carry inherently low environmental risks. Tree planting projects are explicitly excluded by The Gold Standard.
 
 ## Clean Development Mechanism
-
-https://cdm.unfccc.int/
 
 The CDM has been criticised for "weak environmental integrity, high transaction costs and complex governance." by [Michaelowa 2012](http://cdmpolicydialogue.org/research/1030_strengths.pdf) 
 
@@ -49,9 +36,7 @@ http://www.cdcclimat.com/IMG/pdf/12-10-05_climate_report_37_-_10_lessons_from_10
 
 Units are called Certified Emissions Reduction (CER) credits.
 
-CDM also 
-
-started with the Kyoto protocol
+Started with the Kyoto protocol
 
 has some concerns with additionality - https://environment.yale.edu/blog/2007/12/additionality-and-the-cdm/
 here is the CDM tool for additionality: http://cdm.unfccc.int/methodologies/PAmethodologies/tools/am-tool-01-v7.0.0.pdf
@@ -68,7 +53,6 @@ Other criticisms of the CDM:
 
 http://www.triplepundit.com/2010/10/cdm-criticism-surges-success-china/
 
-
 http://cdmpolicydialogue.org/research/1030_strengths.pdf
 
 example projects: https://www.afdb.org/fileadmin/uploads/afdb/Documents/Generic-Documents/P2_Examples%20of%20CDM%20projects_AfDB_Dba_210911.pdf
@@ -82,7 +66,6 @@ http://cdm.unfccc.int/Reference/Procedures/reg_proc04.pdf
 # Carbon Retailer Standards
 
 ## Quality Assurance Standard
-
 
 ## ICROA
 
