@@ -1,9 +1,7 @@
-A quick overview of the standards organisation which provide accreditation for the voluntary carbon offset market.
-
-some good notes: http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
+There are two kinds of standards which are relevant in the voluntary carbon offsets market: carbon offset standards (like VCS, Gold Standard, and CDM), and carbon offset retailer standards (like QAS, ICROA, Sustainable Business Network). 
 
 
-a good overview of how the process of offset registration and project lifecycle works: http://energyrecoverycouncil.org/wp-content/uploads/2016/05/120423-VanBrunt-carbon-offsets.pdf
+
 
 # Carbon Offset Standards
 
@@ -99,3 +97,10 @@ The ICROA appears to forbid "forward-selling" (selling of offsets which have not
 >Carbon credits retired by ICROA members for the purpose of offsetting their clients' greenhouse gas emissions shall be in accordance with the following principles:
 
 >2.1.1 Real: All emission reductions and removals and the project activities that generate them shall be proven to have genuinely taken place.
+
+## Further Reading:
+
+http://www.ata.org.au/wp-content/uploads/carbonoffsets.pdf
+
+http://energyrecoverycouncil.org/wp-content/uploads/2016/05/120423-VanBrunt-carbon-offsets.pdf
+
