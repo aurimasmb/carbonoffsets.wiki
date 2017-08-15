@@ -61,6 +61,8 @@ http://eea.epri.com/pdf/ghg-offset-policy-dialogue/workshop08/EPRI_Offsets_Wrksh
 
 http://cdm.unfccc.int/Reference/Procedures/reg_proc04.pdf
 
+## Climate Action Reserve
+
 # Carbon Retailer Standards
 
 ## Quality Assurance Standard
