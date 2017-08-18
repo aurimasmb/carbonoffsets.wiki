@@ -4,7 +4,8 @@ Accurately calculating the carbon footprint you wish to offset is vital and chal
 
 [Carbonfootprint.com](http://www.carbonfootprint.com/calculatorfaqs.html) has a decent explanation. The baseline emissions for a flight are calculated based on the type of flight/plane and the distance traveled. An 8% bump is added to account for planes not often taking the most direct route (avoiding international airspace, etc.). The calculation for your personal share of that flight is based on the seat you have (First or Economy) and average plane occupancy numbers. Sometimes, a factor of 1.9 is used to account for Radiative Forcing (basically, high altitude emissions are more powerful than low-altitude ones). This factor comes from Defra.
 
-The UK government has provided [standard guidance for calculating emissions](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting).
+The UK government has provided [standard guidance for calculating emissions]
+(https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting) associated with various activities. 
 
 ## Online Calculators
 
@@ -29,3 +30,5 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 http://www.co2list.info/topics/calculators
 
 https://www.scu.edu/ethics/focus-areas/more/environmental-ethics/carbon-footprint-calculator/create_calc/
+
+UK Government Standard for Reporting Emissions for Businesses: https://www.gov.uk/government/publications/environmental-reporting-guidelines-including-mandatory-greenhouse-gas-emissions-reporting-guidance
