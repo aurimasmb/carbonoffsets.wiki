@@ -20,7 +20,11 @@ Certain types of emissions are really hard to avoid. For example: if you live fa
 
 **Counter-argument:**
 
+Carbon offsetting simply allows people to keep their impact at the same unsustainably high levels. We should be encouraging people to change their lifestyles.
+
 ## Further Reading
+
+http://bbc.in/1eU9J2f
 
 https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
 
