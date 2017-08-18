@@ -16,7 +16,7 @@ The strongest guarantee for the quality of offsets are the three major carbon of
 
 **4. What does "retiring" / "cancelling" a carbon offset unit mean?**
 
-To ensure that the project is only paid once for each unit of carbon emissions it avoids or sequesters, carbon offset units are tracked using a central registry. Units which have been "retired" or "cancelled" cannot be sold again, meaning that they can not be double counted. This is why all carbon offset units have serial numbers, and why you should demand that your carbon offset retailer provide the serial numbers of the carbon offset units you are purchasing. You want to make sure that the carbon offset project or retailer cannot sell that unit twice (see ["double counting"](https://www.sei-international.org/mediamanager/documents/Publications/Climate/SEI-WP-2014-02-Double-counting-risks-UNFCCC.pdf)), and thereby dilute the carbon offset you have purchased by allowing someone else to claim the same offset or, framed another way, charge you effectively double the the price what is just one half of a carbon unit.
+To ensure that the project is only paid once for each unit of carbon emissions it avoids or sequesters, carbon offset units are tracked using a central registry. Units which have been "retired" or "cancelled" cannot be sold again, meaning that they can not be ["double counted"](https://www.sei-international.org/mediamanager/documents/Publications/Climate/SEI-WP-2014-02-Double-counting-risks-UNFCCC.pdf). This is why all carbon offset units have serial numbers, and why you should demand that your carbon offset retailer provide the serial numbers of the carbon offset units you are purchasing. 
 
 **5. When do my carbon offsets actually take effect?**
 
