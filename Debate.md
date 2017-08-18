@@ -47,6 +47,18 @@ Calculation of carbon offsets depends on being able to accurately compare real e
 
 Yeah. This is definitely a concern - particularly for large projects which are very unique (i.e. do not have many other examples to study to provide an accurate baseline model), for example large hydro-electric plants. For small-scale projects with many baseline scenario examples, like cook-stove projects, emissions reductions / sequestrations may be more clear. 
 
+## Conclusions
+
+_our conclusions here_
+
+key issue is offset quality:
+* additionality
+* permanence
+
+solution: make sure to choose high-quality offset projects, and a trustworthy carbon offset retailer.
+
+
+
 ## Further Reading
 
 https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
