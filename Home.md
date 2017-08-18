@@ -2,7 +2,7 @@ Welcome to the Carbon Offsets wiki!
 
 This is a guide for those interested in offsetting their personal carbon emissions from flying (or anything, really). We created this guide because the information available online for individuals looking to offset their personal emissions is often not clearly presented, out of date, or not impartial.
 
-## Get Started:
+## Quick Version:
 
 **1. Calculate your CO2 emissions in metric tons using the Climate Care.org [online calculator.](https://climatecare.org/calculator/).** _You can add multiple journeys. View your basket to see your total emissions. Do NOT purchase offsets here!_  
 **2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org**](https://www.cooleffect.org/take-action/support-a-project).**  
