@@ -53,7 +53,7 @@ The most significant concerns regarding individual voluntary carbon offsetting a
 
 **Our Recommendation:** Because of these concerns, it is important that individuals ensure that they are purchasing offsets from high-quality projects which are most likely to produce real, permanent, and additional emissions reductions or sequestrations. We've recommended purchasing offsets from projects listed on [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project). Cool Effect claims to be highly selective in choosing projects, providing some assurance that projects are likely to be selling high-quality offsets.
 
-_Note: we feel that the benefits associated with offsetting outweigh the potential negatives associated with the perception that offsetting gives one a "free pass" to pollute, particularly when they are used primarily for hard-to-avoid emissions, like flying to see loved ones._
+_Note: we feel that the benefits associated with offsetting outweigh the potential negatives associated with the perception that offsetting gives one a "free pass" to pollute, particularly when offsets are used primarily to offset hard-to-avoid emissions, like flying to see loved ones._
 
 ## Further Reading
 
