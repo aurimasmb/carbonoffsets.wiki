@@ -24,6 +24,21 @@ Certain types of emissions are really hard to avoid. For example: if you live fa
 
 Carbon offsetting simply allows people to keep their impact at the same unsustainably high levels. We should be encouraging people to change their lifestyles.
 
+
+## Arguments Against Carbon Offsetting
+
+### 1. Rich People Pollute, Poor People Suffer
+
+**Argument:** 
+
+Carbon offsetting essentially allows rich people in developed countries to pay poor people in developing countries to reduce their emissions, potentially reducing their quality of life.
+
+**Counter-Argument:**
+
+In the individual voluntary carbon market, individuals can choose projects which clearly provide co-benefits to local communities. Clean cook stove projects, for instance, provide benefits beyond carbon reductions. Assigning a market value to the carbon emissions reductions associated with these projects provides a way for them to be funded more easily and an on a more continuous basis.
+
+
+
 ## Further Reading
 
 http://bbc.in/1eU9J2f
