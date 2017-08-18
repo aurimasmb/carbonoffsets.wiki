@@ -22,6 +22,8 @@ All offsets registered with VCS, Gold Standard, and CDM represent avoidance or s
 
 **6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
 
+_**Unfinished answer here!**_
+
 CORSIA is a law which will come into eff
 
 add some discussion of [CORSIA](https://www.icao.int/environmental-protection/Pages/market-based-measures.aspx). send to policy page for more detail.
