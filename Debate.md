@@ -6,7 +6,7 @@ It is important to be clear that this debate concerns only the merits of _indivi
 
 ### 1. Low-Hanging Fruit Argument
 
-Certain carbon reductions are really cheap to implement. Monetising these can help us assign a market value to these, and to fund them in the absence of political will to do so. 
+Certain carbon reductions are really cheap to implement. Monetising these can help us assign a market value to these, and to fund them in the absence of political will / aptitude to do so.
 
 ### Offsets are for Emissions Which Can't or Won't Reduce
 
