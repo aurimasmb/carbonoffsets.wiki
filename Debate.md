@@ -22,6 +22,8 @@ Certain types of emissions are really hard to avoid. For example: if you live fa
 
 ## Further Reading
 
+https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
+
 https://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbon-emissions
 
 http://www.fern.org/book/trading-carbon/arguments
