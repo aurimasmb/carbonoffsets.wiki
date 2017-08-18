@@ -25,7 +25,7 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 
 ## Discussion
 
-All current publicly accessible carbon footprint web calculators seem to suffer from one or more the following problems:
+All current publicly accessible carbon footprint web calculators seem to suffer from one or more of the following problems:
 * Are created by a company with vested interest in users purchasing more carbon.
 * Use annoying captive interfaces.
 * Don't output data in machine-readable + human-readable format (i.e. JSON) which could be manipulated by other tools.
