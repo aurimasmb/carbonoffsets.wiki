@@ -1,6 +1,6 @@
 _This page is about the debate over whether carbon offsets are an effective way to combat climate change._
 
-It is important to be clear that this debate concerns only the merits of _individual_ _voluntary_ carbon offsetting. National or international-scale compliance-based carbon offsets are different in many ways. 
+It is important to be clear that this debate concerns only the merits of _**individual**_, _**voluntary**_ carbon offsetting. National or international-scale compliance-based carbon offsets are different in many ways. 
 
 ## Arguments for Carbon Offsetting
 
