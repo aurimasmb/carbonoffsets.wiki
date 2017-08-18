@@ -18,11 +18,11 @@ When you purchase a carbon offset unit from a carbon offsetting project or carbo
 
 **5. When do my carbon offsets actually take effect?**
 
-According to the VCS, carbon offsets are only registered _after_ the avoidance or sequestration of emissions has already taken place. So when you buy a carbon offset which is registered with these standards, you are paying for carbon that has already been either removed from the atmosphere or prevented from entering the atmosphere. Beware of projects outside of the schemes which sell offsets which have not yet occurred (for example: Kolvidur)!
-Selling offsets which have not yet occurred is called "forward selling." This is risky and it is not recommended to purchase these kinds of offsets! 
-
+All offsets registered with VCS, Gold Standard, and CDM represent avoidance or sequestration of emissions which have already occurred. These units are typically registered on an annual basis, the year of issuance is typically called the offset "vintage." Individuals looking to offset personal carbon should beware of retailers which "forward sell" offsets - i.e. sell offsets which have not yet occurred, for example: the Kolvidur tree planting program. These can carry significant risk that offsets may never occur. Furthermore, some, like Kolvidur, sell offsets which accrue over very long time periods - 90 years in the case of Kolvidur! If you want immediate carbon offsets, make sure to purchase VCS, Gold Standard or CDM-verified offsets. 
 
 **6. What about laws requiring airlines to automatically offset their emissions, like CORSIA?**
+
+CORSIA is a law which will come into eff
 
 add some discussion of [CORSIA](https://www.icao.int/environmental-protection/Pages/market-based-measures.aspx). send to policy page for more detail.
 
