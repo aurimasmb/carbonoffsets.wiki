@@ -16,12 +16,6 @@ The strongest guarantee for the quality of offsets are the three major carbon of
 
 When you purchase a carbon offset unit from a carbon offsetting project or carbon offset retailer, you are essentially paying that project some money to cover the costs of implementing a technology or method which has either 1) avoided some CO2 emissions, or 2) sequestered some CO2 from the atmosphere. To ensure that the project is only paid once for each unit of carbon emissions it avoids or sequesters, carbon offset units are tracked using a central registry. Units which have been "retired" or "cancelled" cannot be sold again, meaning that they can not be double counted. This is why all carbon offset units have serial numbers, and why you should demand that your carbon offset retailer provide the serial numbers of the carbon offset units you are purchasing. You want to make sure that the carbon offset project or retailer cannot sell that unit twice (see ["double counting"](https://www.sei-international.org/mediamanager/documents/Publications/Climate/SEI-WP-2014-02-Double-counting-risks-UNFCCC.pdf)), and thereby dilute the carbon offset you have purchased by allowing someone else to claim the same offset or, framed another way, charge you effectively double the the price what is just one half of a carbon unit.
 
-
-
-
-
-When you purchase a VCU from a project, the project/provider "retire" that unit from the central registry, meaning no one else can buy it as an offset. "Retirement" ensures that no VCUs are ["double-counted"](http://database.v-c-s.org/sites/v-c-s.org/files/VCS%20Policy%20Brief,%20Double%20Counting.pdf). Ideally, a provider would give you explicit evidence that your purchase retired the appropriate number of units, though we have been unable to find one that gives specifics about our purchases.
-
 **5. When do my carbon offsets actually take effect?**
 
 According to the VCS, carbon offsets are only registered _after_ the avoidance or sequestration of emissions has already taken place. So when you buy a carbon offset which is registered with these standards, you are paying for carbon that has already been either removed from the atmosphere or prevented from entering the atmosphere. Beware of projects outside of the schemes which sell offsets which have not yet occurred (for example: Kolvidur)!
