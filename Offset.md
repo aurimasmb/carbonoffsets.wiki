@@ -1,6 +1,6 @@
 ## Quick Version:
 
-The weakest link in the voluntary carbon offset market today is the lack of transparency and regulation of carbon offset retailers. We spent a long time vetting carbon offset retailers to find ones which are transparent in their operations and sell high-quality offsets. 
+The weakest link in the individual voluntary carbon offset market today is the lack of transparency and regulation of carbon offset retailers. We spent a long time vetting carbon offset retailers to find ones which are transparent in their operations and sell high-quality offsets. 
 
 **Conclusion: we recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project).**
 
