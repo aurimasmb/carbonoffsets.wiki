@@ -4,7 +4,7 @@ It is important to be clear that this debate concerns only the merits of _indivi
 
 ## Arguments for Carbon Offsetting
 
-### 1. Low-Hanging Fruit Argument
+### 1. The Carbon Offset Market Funds Low-Hanging Fruit Emissions Reductions
 
 **Argument:**
 
@@ -12,7 +12,7 @@ Certain carbon reductions are really cheap to implement. Monetising these can he
 
 **Counter-argument:**
 
-### Offsets are for Emissions Which We As Individuals Can't or Won't Reduce
+### 2. Offsets are for Emissions Which We As Individuals Can't or Won't Reduce
 
 **Argument:**
 
