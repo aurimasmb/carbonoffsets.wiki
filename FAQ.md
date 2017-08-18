@@ -31,3 +31,7 @@ add some discussion of [CORSIA](https://www.icao.int/environmental-protection/Pa
 **7. But is climate change even happening? Why does reducing/sequestering carbon emissions matter?**
 
 [NASA](https://climate.nasa.gov/evidence/) does a pretty good job of explaining anthropogenic climate change and the role of carbon emissions in causing it.
+
+## Further Reading
+
+* Arguments (and counter-arguments) for Carbon Offsetting: http://www.fern.org/book/trading-carbon/arguments
