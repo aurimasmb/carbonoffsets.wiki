@@ -12,7 +12,7 @@ Certain carbon reductions are really cheap to implement. Monetising these can he
 
 **Counter-argument:**
 
-Many carbon offset projects have major issues with additionality, reality, or permanence of offsets. It is very difficult to enforce standards to ensure that offsets are high-quality. If an offset is not real, additional, or permanent, it is not worth its stated value in carbon emissions reductions / sequestration. 
+Many carbon offset projects have major issues with additionality, reality, or permanence of offsets. It is very difficult to enforce standards to ensure that offsets are high-quality. If an offset is not real, additional, or permanent, it is not worth its full stated value in carbon emissions reductions / sequestration.  
 
 ### 2. Offsets are for Emissions Which We As Individuals Can't or Won't Reduce
 
