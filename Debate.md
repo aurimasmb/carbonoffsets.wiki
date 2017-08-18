@@ -2,7 +2,7 @@ _This page is about the debate over whether carbon offsets are an effective way 
 
 It is important to be clear that this debate concerns only the merits of _**individual**_, _**voluntary**_ carbon offsetting. National or international-scale compliance-based carbon offsets are different in many ways. We're interested in establishing whether carbon offsets are an effective means for individuals to voluntarily reduce their contribution to climate change.
 
-## Arguments for Carbon Offsetting
+## Arguments for Individual Voluntary Carbon Offsetting
 
 ### 1. The Carbon Offset Market Funds Low-Hanging Fruit Emissions Reductions
 
@@ -33,3 +33,5 @@ https://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbo
 http://www.fern.org/book/trading-carbon/arguments
 
 http://climateandcapitalism.com/2008/09/29/carbon-trading-the-wrong-way-to-deal-with-global-warming/
+
+https://climatecare.org/carbon-offsetting-discussed-on-bbc-radio-4s-pm/
