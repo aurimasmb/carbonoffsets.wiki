@@ -26,7 +26,7 @@ _For a good overview, check out the [Offset page](wiki/Offset)._
 
 We _do_ think that carbon offsets are an effective way to reduce your personal contribution to climate change, as long as you are critical and careful about where you purchase your offsets from.
 
-Here are the key arguments for carbon voluntary individual carbon offsetting:
+Here are the key arguments for voluntary individual carbon offsetting:
 
 1. Voluntary carbon offsets provide a way for individuals to reduce impacts from emissions **hard-to-avoid emissions** (like flying to another continent to visit loved ones.)
 2. High-quality carbon offset projects provide a way to fund cheap **"low-hanging fruit" emissions reductions** which might not otherwise happen due to lack of political will or organisation.
