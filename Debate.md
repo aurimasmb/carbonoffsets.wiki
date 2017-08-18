@@ -41,8 +41,6 @@ In the individual voluntary carbon market, individuals can choose projects which
 
 ## Further Reading
 
-http://bbc.in/1eU9J2f
-
 https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
 
 https://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbon-emissions
