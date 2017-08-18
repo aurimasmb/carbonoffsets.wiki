@@ -37,7 +37,15 @@ Carbon offsetting essentially allows rich people in developed countries to pay p
 
 In the individual voluntary carbon market, individuals can choose projects which clearly provide co-benefits to local communities. Clean cook stove projects, for instance, provide benefits beyond carbon reductions. Assigning a market value to the carbon emissions reductions associated with these projects provides a way for them to be funded more easily and an on a more continuous basis.
 
+### 2. It Is Very Difficult to Accurately Calculate Emissions Reductions
 
+**Argument:**
+
+Calculation of carbon offsets depends on being able to accurately compare real emissions with hypothetical "baseline emissions" that would have taken place had an offsetting project not taken place. This "baseline" scenario is very difficult to model, as by definition, it does not take place. A key concern is that reductions which may already be economically profitable, and thus would have likely been pursued anyway, can be monetised through carbon offsetting schemes. 
+
+**Counter-Argument:**
+
+Yeah. This is definitely a concern - particularly for large projects which are very unique (i.e. do not have many other examples to study to provide an accurate baseline model), for example large hydro-electric plants. For small-scale projects with many baseline scenario examples, like cook-stove projects, emissions reductions / sequestrations may be more clear. 
 
 ## Further Reading
 
