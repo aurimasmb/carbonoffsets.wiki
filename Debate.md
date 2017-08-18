@@ -47,17 +47,13 @@ Calculation of carbon offsets depends on being able to accurately compare real e
 
 Yeah. This is definitely a concern - particularly for large projects which are very unique (i.e. do not have many other examples to study to provide an accurate baseline model), for example large hydro-electric plants. For small-scale projects with many baseline scenario examples, like cook-stove projects, emissions reductions / sequestrations may be more clear. 
 
-## Conclusions
+## Our Conclusions
 
-_our conclusions here_
+The most significant concerns regarding individual voluntary carbon offsetting appear to the quality of offsets sold. Offsets may not be real, permanent or additional. 
 
-key issue is offset quality:
-* additionality
-* permanence
+**Our Recommendation:** Because of these concerns, it is important that individuals ensure that they are purchasing offsets from high-quality projects which are most likely to produce real, permanent, and additional emissions reductions or sequestrations. We've recommended purchasing offsets from projects listed on Cool Effect.org. Cool Effect claims to be highly selective in choosing projects, providing some assurance that projects are likely to be selling high-quality offsets.
 
-solution: make sure to choose high-quality offset projects, and a trustworthy carbon offset retailer.
-
-
+_Note: we feel that the benefits associated with offsetting outweigh the potential negatives associated with the perception that offsetting gives one a "free pass" to pollute, particularly when they are used primarily for hard-to-avoid emissions, like flying to see loved ones._
 
 ## Further Reading
 
