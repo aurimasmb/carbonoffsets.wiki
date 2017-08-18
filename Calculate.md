@@ -32,3 +32,5 @@ http://www.co2list.info/topics/calculators
 https://www.scu.edu/ethics/focus-areas/more/environmental-ethics/carbon-footprint-calculator/create_calc/
 
 UK Government Standard for Reporting Emissions for Businesses: https://www.gov.uk/government/publications/environmental-reporting-guidelines-including-mandatory-greenhouse-gas-emissions-reporting-guidance
+
+http://www.open.edu/openlearncreate/mod/oucontent/view.php?id=22692&printable=1
