@@ -16,7 +16,7 @@ Certain carbon reductions are really cheap to implement. Monetising these can he
 
 **Argument:**
 
-"Love-miles".
+Certain types of emissions are really hard to avoid. For example: if you live far away from family or friends, it would be very difficult to avoid flying to visit them ("love miles"). Offsetting provides a way to reduce the impact associated with emissions which are really hard to avoid.
 
 **Counter-argument:**
 
