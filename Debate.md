@@ -4,9 +4,12 @@ It is important to be clear that this debate concerns only the merits of _indivi
 
 ## Arguments for Carbon Offsetting
 
-### 
+### Low-Hanging Fruit Argument
 
-###
+
+### Offsets are for Emissions Which Can't or Won't Reduce
+
+"Love-miles".
 
 ###
 
@@ -15,5 +18,9 @@ It is important to be clear that this debate concerns only the merits of _indivi
 ###
 
 ## Arguments against Carbon Offsetting
+
+## Further Reading
+
+http://www.fern.org/book/trading-carbon/arguments
 
 http://climateandcapitalism.com/2008/09/29/carbon-trading-the-wrong-way-to-deal-with-global-warming/
