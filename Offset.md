@@ -1,3 +1,7 @@
+## TL;DR:
+
+The weakest link in the voluntary carbon offset market right is carbon offset retailers. We spent a long time vetting carbon offset retailers to find ones which you can trust to be transparent and to sell high-quality offsets. We recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project).
+
 ## How the Voluntary Carbon Offset Market Works
 
 ### How Carbon Offsets are Created
