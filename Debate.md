@@ -35,3 +35,5 @@ http://www.fern.org/book/trading-carbon/arguments
 http://climateandcapitalism.com/2008/09/29/carbon-trading-the-wrong-way-to-deal-with-global-warming/
 
 https://climatecare.org/carbon-offsetting-discussed-on-bbc-radio-4s-pm/
+
+http://www.worldwatch.org/node/5134
