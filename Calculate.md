@@ -13,9 +13,8 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 
 | Calculator        | Emissions Types | Notes | Methodology  |  
 |-------------------|----------------------|-------------|---|
-|                   |                      |             |   |  
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart#) |   Flight, Car, Coach Train, Tube, Tonnes    | Slightly annoyingly doesn't show a total CO2 emissions for all journeys. However, you can easily back-calculate this from the price of CO2 offsets provided. | [Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |   
-| [Climate Care](https://climatecare.org/calculator/)      |          |     |   |   
+| [Climate Care](https://climatecare.org/calculator/)      |     Flight, Car, Domestic Energy Use, Event   | Nice calculator. You can easily see your total carbon emissions on the basket page. |  [Methodology](http://climatecare.org/calculator-methodology/) |   
 | [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |  will calculate footprint for everything from flights to houses to trains and so on.                |       |   |   
 | [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)   |  | Annoyingly doesn't allow you to change the origin airport on flights after the first leg has been added. ||  
 | [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       ||||
