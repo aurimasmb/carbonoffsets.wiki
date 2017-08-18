@@ -51,6 +51,8 @@ Yeah. This is definitely a concern - particularly for large projects which are v
 
 https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
 
+http://www.endscarbonoffsets.com/index.cfm?action=debate.commentary&no=9
+
 https://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbon-emissions
 
 http://www.fern.org/book/trading-carbon/arguments
