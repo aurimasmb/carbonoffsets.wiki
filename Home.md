@@ -10,7 +10,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 
 _Let's see how much of our collective carbon footprint we can offset!_
 
-## The Long Version:
+## Long Version:
 
 Voluntary carbon offsetting is still a relatively new and the market is not very transparent or well regulated. We wanted to answer some of our own questions and concerns about carbon offsetting before recommending that anyone purchase offsets. This wiki is a collection of what we've learned.
 
