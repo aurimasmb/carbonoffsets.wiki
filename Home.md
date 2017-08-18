@@ -4,7 +4,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 
 ## TL;DR:
 
-**1. Calculate your total CO2 emissions in tonnes using the Climate Care.org [online calculator.](https://climatecare.org/calculator/).** _You can add multiple journeys. View your basket to see your total emissions. Do NOT purchase offsets here!_  
+**1. Calculate total CO2 emissions in metric tons using the Climate Care.org [online calculator.](https://climatecare.org/calculator/).** _You can add multiple journeys. View your basket to see your total emissions. Do NOT purchase offsets here!_  
 **2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org**](https://www.cooleffect.org/take-action/support-a-project).**  
 **3. [**Tell us**](https://fulbrightcarbon2017.typeform.com/to/PXOFF8) how much you offset and which projects you chose!**  
 
