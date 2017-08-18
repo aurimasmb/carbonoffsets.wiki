@@ -4,6 +4,8 @@ Accurately calculating the carbon footprint you wish to offset is vital and chal
 
 [Carbonfootprint.com](http://www.carbonfootprint.com/calculatorfaqs.html) has a decent explanation. The baseline emissions for a flight are calculated based on the type of flight/plane and the distance traveled. An 8% bump is added to account for planes not often taking the most direct route (avoiding international airspace, etc.). The calculation for your personal share of that flight is based on the seat you have (First or Economy) and average plane occupancy numbers. Sometimes, a factor of 1.9 is used to account for Radiative Forcing (basically, high altitude emissions are more powerful than low-altitude ones). This factor comes from Defra.
 
+The UK government has provided [standard guidance for calculating emissions](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting).
+
 ## Online Calculators
 
 Many websites exist to help you calculate your carbon footprint, which you can then partially or fully offset. Most of our recommended [providers](Offset) also have calculators built in.
@@ -19,4 +21,11 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 | [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)   | Flights | Annoyingly doesn't allow you to change the origin airport on flights after the first leg has been added. | [Methodology](https://www.icao.int/environmental-protection/CarbonOffset/Documents/Methodology_ICAO_Carbon_Calculator_v9_2016.pdf) |  
 | [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       |Various Transport, Household Waste, Domestic Energy| Generally just a really crappy design. Wouldn't trust this. | Various sources listed. No detailed methodology. |
 | [MyClimate](https://co2.myclimate.org/en/offset_further_emissions)    | Flights, Various Transport, Domestic Energy,  |    | Seems fine for flights at least. You have to click through to add things to basket before you can see totals.  | [Methodology](http://www.myclimate.org/fileadmin/myc/files_myc_perf/12_flight_calculator_documentation_EN.pdf) | 
-|  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |    |    |   |   
+|  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |  Flights, Various Transport, Domestic Energy, Tonnes |    | Uses [UK Gov Standard Guidance](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting)  |   
+
+
+## Further Reading
+
+http://www.co2list.info/topics/calculators
+
+https://www.scu.edu/ethics/focus-areas/more/environmental-ethics/carbon-footprint-calculator/create_calc/
