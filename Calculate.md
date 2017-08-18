@@ -15,15 +15,7 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 |-------------------|----------------------|-------------|---|
 | [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/cart#) |   Flight, Car, Coach Train, Tube, Tonnes    | Slightly annoyingly doesn't show a total CO2 emissions for all journeys. However, you can easily back-calculate this from the price of CO2 offsets provided. | [Methodology](https://www.bptargetneutral.com/uk/calculate/bundles/offset/pdf/uk/BP-Target-Neutral_Online-Calculator-Transport-Emissions-Methodology-Statement_April2017.pdf) |   
 | [Climate Care](https://climatecare.org/calculator/)      |     Flight, Car, Domestic Energy Use, Event   | Nice calculator. You can easily see your total carbon emissions on the basket page. |  [Methodology](http://climatecare.org/calculator-methodology/) |   
-| [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |  will calculate footprint for everything from flights to houses to trains and so on.                |       | The calculations for primary emissions are based on conversion factors sourced from:
-
-Department for Environment, Food and Rural Affairs (DEFRA) - UK
-World Resource Institute (WRI) Greenhouse Gas (GHG) Protocol
-Vehicle Certification Agency (VCA) - UK
-US Environmental Protection Agency (EPA) - USA
-US Department of Energy (DOE) - USA
-Green House Office - Australia
-Standards Association (CSA) GHG Registries - Canada  |   
+| [Carbon Footprint](http://www.carbonfootprint.com/calculator.aspx) |  will calculate footprint for everything from flights to houses to trains and so on.                |   Annoyingly only allows 3 flight lets. Results don't show individual flights or other itemized contributions. Not recommended.  | Various Sources (Listed on Calculator page.)  |   
 | [ICOA](https://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx)   |  | Annoyingly doesn't allow you to change the origin airport on flights after the first leg has been added. ||  
 | [Climate Neutral Now](http://climateneutralnow.org/Pages/calculator.aspx)       ||||
 | [MyClimate](http://www.http://co2.myclimate.org/en/flight_calculators/new)    |  |    |   |   
