@@ -10,7 +10,7 @@ Of course! Do all you can. Carbon offsets are primarily for those emissions that
 
 **3. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
 
-The strongest guarantee for the quality of offsets are the three major carbon offsets standards bodied: VCS, Gold Standard, and CDM. These bodies make sure that carbon offset projects produce real, permanent, and additional carbon emissions reductions or carbon sequestration. You should only purchase offsets from projects accredited by these standards bodies. You should also be careful in choosing a carbon offset retailer - see the [Offset page](wiki/Offset) for details.
+The strongest guarantee for the quality of offsets are the three major carbon offsets standards bodied: VCS, Gold Standard, and CDM. These bodies make sure that carbon offset projects produce real, permanent, and [additional](https://en.wikipedia.org/wiki/Additionality) carbon emissions reductions or carbon sequestration. You should only purchase offsets from projects accredited by these standards bodies. You should also be careful in choosing a carbon offset retailer - see the [Offset page](wiki/Offset) for details.
 
 **4. What does "retiring" / "cancelling" a carbon offset unit mean?**
 
