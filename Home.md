@@ -32,6 +32,7 @@ Of course, offsetting should only be _a part of your plan_ to reduce your impact
 
 If you'd like to learn more, check out our notes on:
 
+* [The Carbon Offsetting Debate](wiki/Debate)
 * [Emissions Calculation](wiki/Calculate)
 * [Offset Purchasing](wiki/Offset)
 * [Standards](wiki/Standards)
