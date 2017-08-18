@@ -24,6 +24,18 @@ Many websites exist to help you calculate your carbon footprint, which you can t
 | [MyClimate](https://co2.myclimate.org/en/offset_further_emissions)    | Flights, Various Transport, Domestic Energy,  |    | Seems fine for flights at least. You have to click through to add things to basket before you can see totals.  | [Methodology](http://www.myclimate.org/fileadmin/myc/files_myc_perf/12_flight_calculator_documentation_EN.pdf) | 
 |  [CarbonBalanced.Org](http://www.carbonbalanced.org/calculator/flights.asp)    |  Flights, Various Transport, Domestic Energy, Tonnes | Seems fine.   | Uses [UK Gov Standard Guidance](https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting)  |   
 
+## Discussion
+
+All current publicly accessible carbon footprint web calculators seem to suffer from one or more the following problems:
+* Are created by a company with vested interest in users purchasing more carbon.
+* Use annoying captive interfaces.
+* Don't output data in machine-readable + human-readable format (i.e. JSON) which could be manipulated by other tools.
+* Sometimes don't provide clear sources for values used. 
+* Aren't open-source.
+
+Auri would love to find an open-source tool which sources standard government data and allows for simple machine and human interfacing with this data and established calculation methods. 
+
+If no such tool yet exists, would be nice if someone made one.
 
 ## Further Reading
 
