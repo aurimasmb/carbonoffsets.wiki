@@ -2,7 +2,7 @@
 
 The weakest link in the voluntary carbon offset market today is the lack of transparency and regulation of carbon offset retailers. We spent a long time vetting carbon offset retailers to find ones which you can trust to be transparent and to sell high-quality offsets. 
 
-**We recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project).**
+**Conclusion: We recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project).**
 
 ## How the Voluntary Carbon Offset Market Works
 
