@@ -2,7 +2,7 @@ _Note: these notes are incomplete! If you'd like to contribute, shoot us an emai
 
 **1. Are carbon offsets a scam?**
 
-Some are. The carbon offsets market has suffered from issues of transparency and lack of [additionality](https://en.wikipedia.org/wiki/Additionality). That's why we took the time to do this research - wanted to see whether carbon offsetting could be an effective way to combat climate change, and find out how best to navigate the carbon offsets market as an individual looking to offset one's personal emissions. Our conclusions: the standards bodies which accredit and verify carbon offset projects and the offsets they sell enforce fairly high standards. The weak link is carbon offset retailers. We spent a long time vetting these, to find one which we believe is transparent and sells high quality offsets. Check out the [Offsetting](wiki/Offset) page.
+Some are. The carbon offsets market has suffered from issues of transparency and lack of [additionality](https://en.wikipedia.org/wiki/Additionality). That's why we took the time to do this research - we wanted to see whether carbon offsetting could be an effective way to combat climate change, and find out how best to navigate the carbon offsets market as an individual looking to offset one's personal emissions. Our conclusions: the standards bodies which accredit and verify carbon offset projects and the offsets they sell enforce fairly high standards. The weak link is carbon offset retailers. We spent a long time vetting these, to find one which we believe is transparent and sells high quality offsets. Check out the [Offsetting](wiki/Offset) page.
 
 **2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
 
