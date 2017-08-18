@@ -25,7 +25,7 @@ Certain types of emissions are really hard to avoid. For example: if you live fa
 Carbon offsetting simply allows people to keep their impact at the same unsustainably high levels. We should be encouraging people to change their lifestyles.
 
 
-## Arguments Against Carbon Offsetting
+## Arguments Against Individual Voluntary Carbon Offsetting
 
 ### 1. Rich People Pollute, Poor People Suffer
 
