@@ -8,14 +8,14 @@ Some are. The carbon offsets market has suffered from issues of transparency and
 
 Of course! Do all you can. Carbon offsets are primarily for those emissions that are much harder to avoid, like flying (Especially if you live far away from family and friends...). We think offsets can also be effective as a temporary measure to reduce your impact, until we develop the technology to reduce the emissions associated with our lifestyles to within sustainable levels.
 
-**3. What does it _actually mean_ to "offset" your carbon?**
+**3. What does it actually mean to "offset" your carbon?**
 
 When you purchase a carbon offset unit from a carbon offsetting project or carbon offset retailer, you are essentially paying that project some money to cover the costs of implementing a technology or method which has either:
 
 1. **Avoided** some CO2 emissions, _or_ 
 2. **Sequestered** some CO2 from the atmosphere. 
 
-For example - [replacing an inefficient cook-stove with a more efficient stove](https://www.cooleffect.org/lib/content/wp-content/uploads/2016/02/ISS5-GS-447-MR-1-April-2012-31-December-2012.pdf) results in reduced emissions over the time period during which it is used. A project which plants trees in a grassland results in that area of land containing more atmospheric carbon than it did before, by sequestering it into trees.
+For example - [replacing an inefficient cook-stove with a more efficient stove](https://www.cooleffect.org/lib/content/wp-content/uploads/2016/02/ISS5-GS-447-MR-1-April-2012-31-December-2012.pdf) **avoids** emissions over the time period during which it is used. A project which plants trees in a grassland results in that area of land containing more atmospheric carbon than it did before, by **sequestering** it into trees.
 
 **4. How do we know if the carbon offsets we buy actually result in Carbon Dioxide reductions in the atmosphere?**
 
