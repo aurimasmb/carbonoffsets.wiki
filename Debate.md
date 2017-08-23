@@ -67,6 +67,8 @@ _Note: we feel that the benefits associated with offsetting outweigh the potenti
 
 ## Further Reading
 
+http://www.independent.co.uk/life-style/motoring/is-carbon-offset-an-effective-addition-to-your-green-lifestyle-a7501226.html
+
 https://www.foe.co.uk/sites/default/files/downloads/dangerous_distraction.pdf
 
 http://www.endscarbonoffsets.com/index.cfm?action=debate.commentary&no=9
