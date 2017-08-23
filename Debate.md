@@ -84,3 +84,5 @@ https://climatecare.org/carbon-offsetting-discussed-on-bbc-radio-4s-pm/
 http://www.worldwatch.org/node/5134
 
 http://www.nature.com/news/the-inconvenient-truth-of-carbon-offsets-1.10373
+
+http://www.ethicalconsumer.org/buyersguides/energy/carbonoffsets.aspx
