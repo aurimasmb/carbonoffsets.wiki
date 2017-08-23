@@ -28,7 +28,7 @@ We _do_ think that carbon offsets are an effective way to reduce your personal c
 
 Here are the key arguments for voluntary individual carbon offsetting:
 
-1. Voluntary carbon offsets provide a way for individuals to reduce impacts from emissions **hard-to-avoid emissions** (like flying to another continent to visit loved ones.)
+1. Voluntary carbon offsets provide a way for individuals to reduce impacts from **hard-to-avoid emissions** (like flying to another continent to visit loved ones.)
 2. High-quality carbon offset projects provide a way to fund cheap **"low-hanging fruit" emissions reductions** which might not otherwise happen due to lack of political will or organisation.
 3. High-quality carbon offset projects can provide **co-benefits** to communities or ecosystems. Choose projects with co-benefits you care about.
 
