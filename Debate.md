@@ -49,9 +49,9 @@ Yeah. This is definitely a concern - particularly for large projects which are v
 
 ## Our Conclusions
 
-The most significant concerns regarding individual voluntary carbon offsetting appear to the **quality of offsets** sold. Offsets may not be real, permanent or additional. 
+The most significant concerns regarding individual voluntary carbon offsetting appear to the **quality of offsets** sold. Offsets may not be real, permanent or additional, and may have negative impacts on local communities and ecologies.
 
-**Our Recommendation:** Because of these concerns, it is important that individuals ensure that they are purchasing offsets from high-quality projects which are most likely to produce real, permanent, and additional emissions reductions or sequestrations. We've recommended purchasing offsets from projects listed on [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project). Cool Effect claims to be highly selective in choosing projects, providing some assurance that projects are likely to be selling high-quality offsets.
+**Our Recommendation:** Because of these concerns, it is important that individuals ensure that they are purchasing offsets from high-quality projects which are most likely to produce real, permanent, and additional emissions reductions or sequestrations, and have positive impacts on local communities and ecologies. We've recommended purchasing offsets from projects listed on [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project). Cool Effect claims to be highly selective in choosing projects, providing some assurance that projects are likely to be selling high-quality offsets with well-documented co-benefits.
 
 _Note: we feel that the benefits associated with offsetting outweigh the potential negatives associated with the perception that offsetting gives one a "free pass" to pollute, particularly when offsets are used primarily to offset hard-to-avoid emissions, like flying to see loved ones._
 
