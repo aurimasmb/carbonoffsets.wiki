@@ -12,7 +12,7 @@ Certain carbon reductions are really cheap to implement. Monetising these can he
 
 **Counter-argument:**
 
-Many carbon offset projects have major issues with additionality, reality, or permanence of offsets. It is very difficult to enforce standards to ensure that offsets are high-quality. If an offset is not real, additional, or permanent, it is not worth its full stated value in carbon emissions reductions / sequestration.  
+The carbon offset market reduces pressure on governments and industry to develop the expensive carbon emissions reduction technologies which are needed to reduce emissions in the developed world. (See Argument 3 in _Arguments against carbon offsetting._)
 
 ### 2. Offsets are for Emissions Which We As Individuals Can't or Won't Reduce
 
@@ -46,6 +46,16 @@ Calculation of carbon offsets depends on being able to accurately compare real e
 **Counter-Argument:**
 
 Yeah. This is definitely a concern - particularly for large projects which are very unique (i.e. do not have many other examples to study to provide an accurate baseline model), for example large hydro-electric plants. For small-scale projects with many baseline scenario examples, like cook-stove projects, emissions reductions / sequestrations may be more clear. 
+
+### 3. The option to "offset" reduces market pressure to develop truly low-carbon technologies
+
+**Argument:**
+
+If people think that they can just "offset" their emissions by paying for other people to make reductions elsewhere, then there will be less market pressure to develop the truly low-carbon technologies to prevent the emissions which we are trying to offset, (i.e. more effective video conferencing tools, more efficient transportation networks.)
+
+**Counter-argument:**
+
+When implemented with the necessary regulation, carbon offsets provide the market mechanism to _incentivise_ the development of carbon emissions reduction and sequestration technologies - particularly ones which have the greatest reductions per funds invested. (See Argument 1 in _Arguments for Carbon Offsetting._).
 
 ## Our Conclusions
 
