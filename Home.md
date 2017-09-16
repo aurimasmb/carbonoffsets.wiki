@@ -16,7 +16,7 @@ Voluntary carbon offsetting is still a relatively new and the market is not very
 
 _For a good overview, check out the [Offset page](wiki/Offset)._
 
-### Our Conclusions:
+### Our Findings:
 
 1. There are established **standards** (VCS, Gold Standard, and CDM) which are doing an increasingly good job at enforcing quality requirements on carbon offsetting projects and retailers. 
 2. The carbon offset market is still not very convenient or transparent for _individuals_ seeking to offset their carbon emissions (businesses are better catered for). Individuals need to do their own **due diligence** to make sure that they are purchasing high-quality offsets at a reasonable price.  
