@@ -4,6 +4,21 @@ The weakest link in the individual voluntary carbon offset market today is the l
 
 **Conclusion: we recommend [Cool Effect.org](https://www.cooleffect.org/take-action/support-a-project) and [BP Target Neutral](https://www.bptargetneutral.com/uk/calculate/plane/)**. 
 
+||Pros| Cons|
+|--|--|--|
+| CoolEffect.org| 
+* Ability to choose individual projects
+* Known, low fee on top of offset cost (9.87%).
+| 
+* No proof of retirement (offset unit serial numbers.)
+|
+| BP Target Neutral |
+* Significantly lower cost of offsets.
+* Diverse project portfolio.
+|
+* No proof of retirement (offset unit serial numbers.)
+|
+
 ## How the Voluntary Carbon Offset Market Works
 
 ### How Carbon Offsets are Created
