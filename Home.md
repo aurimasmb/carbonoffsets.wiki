@@ -5,7 +5,7 @@ This is a guide for those interested in offsetting their personal carbon emissio
 ## Quick Version:
 
 **1. Calculate your CO2 emissions in metric tons using the Climate Care.org [online calculator.](https://climatecare.org/calculator/).** _You can add multiple journeys. View your basket to see your total emissions. Do NOT purchase offsets here!_  
-**2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org**](https://www.cooleffect.org/take-action/support-a-project), or from [BP Target Neutral.](https://www.bptargetneutral.com/uk/calculate/plane/) (See [Project Portfolio](https://www.bptargetneutral.com/uk/how-we-work/our-projects/).)** 
+**2. Purchase carbon offsets from one or more projects listed on [**Cool Effect.org**](https://www.cooleffect.org/take-action/support-a-project), or from [BP Target Neutral.](https://www.bptargetneutral.com/uk/calculate/plane/) (See [Project Portfolio](https://www.bptargetneutral.com/uk/how-we-work/our-projects/).)**  
 **3. [**Tell us**](https://fulbrightcarbon2017.typeform.com/to/PXOFF8) how much you offset and which projects you chose!**  
 
 _Let's see how much of our collective carbon footprint we can offset!_
@@ -19,7 +19,7 @@ _For a good overview, check out the [Offset page](wiki/Offset)._
 ### Our Conclusions:
 
 1. There are established **standards** (VCS, Gold Standard, and CDM) which are doing an increasingly good job at enforcing quality requirements on carbon offsetting projects and retailers. 
-2. The carbon offset market is still not very convenient or transparent for _individuals_ seeking to offset their carbon emissions (businesses are better catered for). Individuals need to do their own **due diligence** to make sure that they are purchasing high-quality offsets at a reasonable price.
+2. The carbon offset market is still not very convenient or transparent for _individuals_ seeking to offset their carbon emissions (businesses are better catered for). Individuals need to do their own **due diligence** to make sure that they are purchasing high-quality offsets at a reasonable price.  
 3. Carbon offsets are **cheap!** At an average of $3.0 per tonne [(Source (p. 8))](http://www.forest-trends.org/documents/files/doc_5591.pdf#), it would cost the average US citizen only $3.0 * 16.4 tonnes ~= $50.00 to offset their entire year's carbon emissions [(Source)](http://databank.worldbank.org/data/reports.aspx?source=2&series=EN.ATM.CO2E.PC&country=#). 
 
 ### Our Recommendation:
