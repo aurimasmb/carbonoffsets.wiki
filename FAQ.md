@@ -6,7 +6,7 @@ Some are. The carbon offsets market has suffered from issues of transparency and
 
 **2. Shouldn't we be trying to reduce our emissions rather than just offset them?**
 
-Of course! Do all you can. Carbon offsets are primarily for those emissions that are much harder to avoid, like flying (Especially if you live far away from family and friends...). We think offsets can also be effective as a temporary measure to reduce your impact, until we develop the technology to reduce the emissions associated with our lifestyles to within sustainable levels.
+Of course! Do all you can. We think carbon offsets are most appropriate for emissions that are much harder to avoid, like flying (Especially if you live far away from family and friends...). We think offsets can also be effective as a temporary measure to reduce your impact, until we develop the technology to reduce the emissions associated with our lifestyles to within sustainable levels.
 
 **3. What does it actually mean to "offset" your carbon?**
 
