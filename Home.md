@@ -48,9 +48,9 @@ Or, check out the [FAQ](wiki/FAQ).
 
 Don't trust us? Here's some more information about flying and carbon offsets from other sources:
 
-*["A complete guide to carbon offsetting"](http://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbon-emissions) or ["How can I offset my flight emissions?"](http://www.theguardian.com/travel/2015/apr/19/how-to-offset-flight-emissions), both from The Guardian.  
-*["Flying is Bad for the Planet. You Can Help Make It Better."](https://www.nytimes.com/2017/07/27/climate/airplane-pollution-global-warming.html?_r=0) from the New York Times.  
-*["On the flight path to global meltdown" in The Guardian](http://www.theguardian.com/environment/2006/sep/21/travelsenvironmentalimpact.ethicalliving) - This article by George Monbiot offers a more extreme argument: that we must halt our air travel pretty much altogether.
+* ["A complete guide to carbon offsetting"](http://www.theguardian.com/environment/2011/sep/16/carbon-offset-projects-carbon-emissions) or ["How can I offset my flight emissions?"](http://www.theguardian.com/travel/2015/apr/19/how-to-offset-flight-emissions), both from The Guardian.  
+* ["Flying is Bad for the Planet. You Can Help Make It Better."](https://www.nytimes.com/2017/07/27/climate/airplane-pollution-global-warming.html?_r=0) from the New York Times.  
+* ["On the flight path to global meltdown" in The Guardian](http://www.theguardian.com/environment/2006/sep/21/travelsenvironmentalimpact.ethicalliving) - This article by George Monbiot offers a more extreme argument: that we must halt our air travel pretty much altogether.
 
 ### Contribute:
 
