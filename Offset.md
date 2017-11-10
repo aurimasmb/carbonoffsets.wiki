@@ -9,6 +9,10 @@ The weakest link in the individual voluntary carbon offset market today is the l
 | **CoolEffect.org** | - Ability to choose individual projects     - Known, low fee on top of offset cost (9.87%). | - No proof of retirement (offset unit serial numbers.)    - Relatively high cost of offsets. | 
 | **BP Target Neutral** | - Significantly lower cost of offsets.     - Diverse project portfolio. | - No proof of retirement (offset unit serial numbers.)     - Inability to choose offset project. |
 
+--- 
+
+## Long Version:
+
 ## How the Voluntary Carbon Offset Market Works
 
 ### How Carbon Offsets are Created
